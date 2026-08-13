@@ -1,0 +1,273 @@
+/* Duty Schedule Board — monthly editor (admin) */
+.dsb-wrap .dsb-monthnav {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	margin: 16px 0 12px;
+	flex-wrap: wrap;
+}
+
+.dsb-monthnav__current {
+	font-size: 18px;
+	font-weight: 600;
+}
+
+.dsb-jump {
+	display: flex;
+	gap: 6px;
+	margin-left: auto;
+}
+
+.dsb-bulk {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	flex-wrap: wrap;
+	padding: 10px 14px;
+	margin-bottom: 12px;
+	background: #fff;
+	border: 1px solid #ccd0d4;
+	border-radius: 4px;
+}
+
+.dsb-bulk {
+	display: block;
+}
+
+.dsb-bulk__row {
+	display: flex;
+	align-items: flex-start;
+	gap: 10px;
+	flex-wrap: wrap;
+}
+
+.dsb-bulk__row + .dsb-bulk__row {
+	margin-top: 10px;
+	padding-top: 10px;
+	border-top: 1px solid #f0f0f1;
+}
+
+.dsb-bulk__row:first-child {
+	align-items: center;
+}
+
+.dsb-bulk__pick {
+	display: flex;
+	align-items: flex-start;
+	gap: 6px;
+	font-size: 12px;
+	font-weight: 600;
+}
+
+.dsb-bulk__pick select {
+	min-width: 170px;
+	font-size: 12px;
+}
+
+.dsb-bulk .description {
+	margin: 0;
+	align-self: center;
+}
+
+table.dsb-calendar-edit {
+	width: 100%;
+	border-collapse: collapse;
+	background: #fff;
+	table-layout: fixed;
+}
+
+table.dsb-calendar-edit th {
+	padding: 6px 4px;
+	font-size: 13px;
+	background: #f1f3f5;
+	border: 1px solid #ccd0d4;
+}
+
+table.dsb-calendar-edit td {
+	vertical-align: top;
+	padding: 6px;
+	border: 1px solid #ccd0d4;
+	height: 118px;
+}
+
+table.dsb-calendar-edit td.dsb-empty {
+	background: #fafafa;
+}
+
+table.dsb-calendar-edit .dsb-sun {
+	color: #c0392b;
+}
+
+table.dsb-calendar-edit .dsb-sat {
+	color: #2b6cb0;
+}
+
+td.dsb-today-cell {
+	background: #fffbe6;
+	box-shadow: inset 0 0 0 2px #f0b849;
+}
+
+.dsb-cell__head {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	margin-bottom: 4px;
+}
+
+.dsb-cell__day {
+	font-size: 14px;
+	font-weight: 700;
+}
+
+.dsb-cell__badge {
+	font-size: 10px;
+	padding: 1px 5px;
+	color: #7a5100;
+	background: #ffe08a;
+	border-radius: 8px;
+}
+
+.dsb-slot {
+	margin-top: 5px;
+	padding-top: 4px;
+	border-top: 1px dashed #dcdcde;
+	color: #1d2327;
+}
+
+.dsb-slot:first-of-type {
+	border-top: 0;
+	padding-top: 0;
+}
+
+.dsb-slot__head {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 4px;
+}
+
+.dsb-slot__label {
+	font-size: 11px;
+	font-weight: 600;
+	color: #50575e;
+}
+
+.dsb-slot__closed {
+	font-size: 11px;
+	white-space: nowrap;
+	color: #50575e;
+}
+
+.dsb-slot__closed input {
+	margin: 0 2px 0 0;
+}
+
+.dsb-slot__staff {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 3px;
+	margin: 3px 0;
+}
+
+.dsb-slot__staff:empty {
+	margin: 0;
+}
+
+.dsb-chip {
+	display: inline-flex;
+	align-items: center;
+	gap: 3px;
+	max-width: 100%;
+	padding: 1px 3px 1px 6px;
+	font-size: 11px;
+	line-height: 1.7;
+	color: #0a4b78;
+	background: #e7f2fb;
+	border: 1px solid #b6d8f2;
+	border-radius: 10px;
+}
+
+.dsb-chip__name {
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.dsb-chip__remove {
+	flex: 0 0 auto;
+	width: 15px;
+	height: 15px;
+	padding: 0;
+	font-size: 13px;
+	line-height: 13px;
+	color: #0a4b78;
+	background: transparent;
+	border: 0;
+	border-radius: 50%;
+	cursor: pointer;
+}
+
+.dsb-chip__remove:hover {
+	color: #fff;
+	background: #b32d2e;
+}
+
+.dsb-slot__add {
+	width: 100%;
+	max-width: 100%;
+	font-size: 11px;
+	min-height: 24px;
+	line-height: 1.4;
+	padding: 0 20px 0 6px;
+	color: #50575e;
+}
+
+.dsb-slot__note {
+	width: 100%;
+	margin-top: 3px;
+	font-size: 11px;
+	min-height: 24px;
+	padding: 0 6px;
+}
+
+.dsb-slot.is-closed .dsb-slot__staff,
+.dsb-slot.is-closed .dsb-slot__add {
+	opacity: .4;
+}
+
+.dsb-slot.is-closed .dsb-slot__head {
+	color: #b32d2e;
+}
+
+.dsb-actions {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	margin: 18px 0;
+	position: sticky;
+	bottom: 0;
+	padding: 10px 0;
+	background: #f0f0f1;
+	z-index: 5;
+}
+
+.button.dsb-danger {
+	color: #b32d2e;
+	border-color: #b32d2e;
+}
+
+.dsb-hint {
+	padding: 10px 14px;
+	background: #fff;
+	border-left: 4px solid #72aee6;
+}
+
+@media (max-width: 1100px) {
+	table.dsb-calendar-edit td {
+		height: auto;
+	}
+
+	.dsb-chip {
+		font-size: 10px;
+	}
+}

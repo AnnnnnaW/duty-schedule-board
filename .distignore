@@ -1,0 +1,11 @@
+# Files that never ship to users (mirrors bin/build-zip.sh).
+.git
+.github
+.gitignore
+.distignore
+bin
+dist
+tests
+node_modules
+*.zip
+.DS_Store
