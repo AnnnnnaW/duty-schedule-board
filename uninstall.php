@@ -2,7 +2,7 @@
 /**
  * Uninstall clean-up.
  *
- * Removes the schedule table, the staff posts and the plugin options.
+ * Removes the schedule and repeating-rule tables, the calendars, the staff posts and the plugin options.
  * To keep the data, add this to wp-config.php before deleting the plugin:
  *   define( 'DUTYSCHED_KEEP_DATA_ON_UNINSTALL', true );
  *
@@ -19,8 +19,10 @@ if ( defined( 'DUTYSCHED_KEEP_DATA_ON_UNINSTALL' ) && DUTYSCHED_KEEP_DATA_ON_UNI
 
 global $wpdb;
 
-$table = $wpdb->prefix . 'dutysched_slots';
-$wpdb->query( "DROP TABLE IF EXISTS {$table}" ); // phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared, WordPress.DB.DirectDatabaseQuery
+foreach ( array( 'dutysched_slots', 'dutysched_rules' ) as $dutysched_table ) {
+	$dutysched_table = $wpdb->prefix . $dutysched_table;
+	$wpdb->query( "DROP TABLE IF EXISTS {$dutysched_table}" ); // phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared, WordPress.DB.DirectDatabaseQuery
+}
 
 $staff = get_posts(
 	array(
@@ -52,3 +54,7 @@ if ( ! is_wp_error( $terms ) ) {
 delete_option( 'dutysched_db_version' );
 delete_option( 'dutysched_settings' );
 delete_option( 'dutysched_migrated_from_cs' );
+delete_option( 'dutysched_calendars' );
+delete_option( 'dutysched_default_calendar' );
+delete_option( 'dutysched_day_colors' );
+delete_option( 'dutysched_month_notes' );

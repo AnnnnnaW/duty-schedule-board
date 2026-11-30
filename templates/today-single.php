@@ -17,8 +17,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 if ( $args['all_closed'] ) {
 	$state = 'is-closed';
 	$text  = $args['atts']['closed_text'];
-} elseif ( ! empty( $args['all_names'] ) ) {
-	$state = count( $args['all_names'] ) > 1 ? 'has-staff has-multiple' : 'has-staff';
+} elseif ( ! empty( $args['all_people'] ) ) {
+	$state = count( $args['all_people'] ) > 1 ? 'has-staff has-multiple' : 'has-staff';
 	$text  = '';
 } else {
 	$state = 'is-empty';
@@ -44,19 +44,11 @@ foreach ( $args['rows'] as $row ) {
 	<?php endif; ?>
 
 	<p class="dsb-single__name <?php echo esc_attr( $state ); ?>">
-		<?php
-		if ( '' !== $text ) {
-			echo esc_html( $text );
-		} else {
-			$last = count( $args['all_names'] ) - 1;
-			foreach ( $args['all_names'] as $i => $name ) {
-				echo '<span class="dsb-single__staff">' . esc_html( $name ) . '</span>';
-				if ( $i < $last ) {
-					echo '<span class="dsb-single__sep">' . esc_html( $args['atts']['separator'] ) . '</span>';
-				}
-			}
-		}
-		?>
+		<?php if ( '' !== $text ) : ?>
+			<?php echo esc_html( $text ); ?>
+		<?php else : ?>
+			<?php echo Duty_Sched_Template::people_html( $args['all_people'], 'dsb-single__staff', $args['atts']['separator'], 'dsb-single__sep' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped inside. ?>
+		<?php endif; ?>
 	</p>
 
 	<?php if ( ! empty( $notes ) ) : ?>

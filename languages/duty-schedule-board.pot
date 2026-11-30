@@ -1,580 +1,1406 @@
-#
+# Copyright (C) 2026 Anna Arakawa
+# This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Duty Schedule Board 2.1.0\n"
-"Report-Msgid-Bugs-To: https://github.com/AnnnnnaW/duty-schedule-board/issues\n"
+"Project-Id-Version: Duty Schedule Board 2.2.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/dsb\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-30T02:37:55+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.11.0\n"
 "X-Domain: duty-schedule-board\n"
 
-#: includes/class-duty-sched-admin.php:52
-#: includes/class-duty-sched-admin.php:76
-#: includes/class-duty-sched-admin.php:77
-msgid "Calendar"
+#. Plugin Name of the plugin
+#: duty-schedule-board.php
+msgid "Duty Schedule Board"
 msgstr ""
 
-#: includes/class-duty-sched-admin.php:65
-#: includes/class-duty-sched-admin.php:66
-#: includes/class-duty-sched-admin.php:308
-msgid "Duty Schedule"
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+#: duty-schedule-board.php
+msgid "https://github.com/AnnnnnaW/duty-schedule-board"
 msgstr ""
 
-#: includes/class-duty-sched-admin.php:106
-#: includes/class-duty-sched-admin.php:107
-msgid "Settings"
+#. Description of the plugin
+#: duty-schedule-board.php
+msgid "Register who is on duty each day on a monthly calendar, then show today's staff — or the whole month — anywhere with a shortcode. Works for clinics, shops, schools, support desks and anything else with a daily rota."
 msgstr ""
 
-#: includes/class-duty-sched-admin.php:115
-#: includes/class-duty-sched-admin.php:116
-msgid "How to use"
+#. Author of the plugin
+#: duty-schedule-board.php
+msgid "Anna Arakawa"
 msgstr ""
 
-#: includes/class-duty-sched-admin.php:148
-#: includes/class-duty-sched-admin.php:540
-msgid "Remove %s"
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:149
-msgid ""
-"Copy last month onto this month? Days are matched by weekday and week "
-"number."
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:150
-msgid "Delete every entry in this month?"
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:184
-msgid "You are not allowed to edit the duty schedule."
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:191
+#: includes/admin/class-duty-sched-admin-calendar.php:77
 msgid "Invalid month."
 msgstr ""
 
-#: includes/class-duty-sched-admin.php:311
-msgid "Schedule saved."
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:313
-msgid "Last month was copied. Check the result, then press Save."
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:315
-msgid "Every entry in this month was deleted."
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:324
-msgid ""
-"Nobody has been added yet. %1$sAdd your first entry%2$s to start filling in "
-"the calendar."
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:341
-msgid "Go"
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:351
-msgid "Fill a weekday:"
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:358
-msgid "Replace with the selection"
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:359
-msgid "Add the selection"
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:360
-msgid "Remove everyone"
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:366
-msgid "Mark as %s"
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:371
-msgid "Apply to this weekday"
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:383
-msgid "Hold Ctrl (Cmd on Mac) to pick several."
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:384
-msgid "This only changes the screen — press Save when you are done."
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:420
-msgid "Today"
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:450
-msgid "Add to this slot"
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:451
-msgid "Add"
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:457
-msgid "Note (optional)"
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:481
-msgid "Save this month"
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:484
-msgid "Copy last month"
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:487
-msgid "Clear this month"
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:497
-msgid "Paste %1$s into a page to show today, or %2$s to show the whole month."
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:588
-msgid "You are not allowed to change these settings."
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:643
-msgid "Word for a person"
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:644
-msgid ""
-"Shown as the menu name and column heading. For example Staff, Doctor, "
-"Teacher or Duty officer."
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:647
-msgid "Word for a category"
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:648
-msgid "For example Department, Team or Subject."
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:651
-msgid "Name of the first slot"
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:652
-msgid ""
-"Used when the day is split in two. For example AM, Morning or Early shift."
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:655
-msgid "Name of the second slot"
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:656
-msgid "For example PM, Afternoon or Late shift."
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:659
-msgid "Name of the all-day slot"
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:660
-msgid "Used when the day is not split."
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:663
-msgid "Default heading"
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:664
-msgid "Heading of [duty_today]. The shortcode attribute title=\"\" overrides it."
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:667
-msgid "Text for a closed slot"
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:668
-msgid "For example Closed, Day off or No clinic."
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:671
-msgid "Text when nobody is set"
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:675
-msgid "Separator between names"
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:679
-msgid "Date format"
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:680
-msgid "PHP date format, for example \"F j (D)\"."
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:685
-msgid "Duty Schedule settings"
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:688
-msgid "Settings saved."
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:690
-msgid "Checked for updates."
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:696
-msgid "How each day is divided"
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:699
-msgid "Slots per day"
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:705
-msgid "Two slots (AM / PM)"
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:710
-msgid "One slot per day"
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:713
-msgid ""
-"Switching modes never deletes anything: entries made in the other mode stay "
-"in the database and come back if you switch again."
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:719
-msgid "Categories"
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:723
-msgid "Group people into categories"
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:729
-msgid "Wording"
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:731
-msgid "Leave a field empty to use the default for the site language."
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:752
-msgid "Styling"
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:755
-msgid "Bundled CSS"
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:759
-msgid "Load the plugin stylesheet on the front end"
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:762
-msgid "Turn this off if your theme styles everything itself."
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:770
-msgid "Save settings"
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:790
-msgid "Updates"
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:793
-msgid "Installed version"
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:797
-msgid "Update source"
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:800
-msgid "Not configured — this plugin will not offer updates."
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:802
-msgid ""
-"To receive updates from a GitHub repository, add this to wp-config.php:"
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:814
-msgid "Releases"
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:819
-msgid ""
-"Latest release: could not be read (the repository may be private, or GitHub "
-"rate-limited the request)."
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:825
-msgid "Version %s is available."
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:830
-msgid "Go to Plugins to update"
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:832
-msgid "This is the latest release."
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:837
-msgid "Check now"
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:839
-msgid "Otherwise the result is cached for six hours."
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:855
-msgid "How to use Duty Schedule Board"
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:857
-msgid "1. Add people"
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:862
-msgid ""
-"Add everyone who can be on duty under \"Duty Schedule > %s\". The optional "
-"role is shown in front of the name, and \"Order\" in the Page Attributes box"
-" controls the order of the dropdowns."
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:868
-msgid "2. Fill in the calendar"
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:870
-msgid ""
-"Pick a month, then use \"+ Add\" in each cell. Several people can be on the "
-"same slot; the order follows the order you added them."
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:871
-msgid ""
-"Tick \"Closed\" for days off. Anyone assigned to a closed slot is removed "
-"when you save."
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:872
-msgid "\"Fill a weekday\" applies a selection to every matching weekday at once."
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:873
-msgid ""
-"\"Copy last month\" repeats the previous month, matching weekday and week "
-"number — the fastest way to prepare a new month."
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:876
-msgid "3. Show it on the site"
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:880
-msgid "Shortcode"
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:881
-msgid "What it shows"
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:885
-msgid "Today, one row per slot."
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:886
-msgid "Today on a single line — good for a header bar."
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:887
-msgid "Today without the AM/PM split: everyone listed once."
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:888
-msgid "The current month as a calendar, with month navigation."
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:889
-msgid "One fixed month, without navigation."
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:893
-msgid "Attributes of [duty_today]"
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:897
-msgid "Attribute"
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:898
-msgid "Default"
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:899
-msgid "Description"
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:904
-msgid "Empty hides the heading."
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:905
-msgid "no hides the date."
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:906
-msgid "PHP date format."
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:907
-msgid "(today)"
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:907
-msgid "Show a specific day, e.g. 2026-09-01."
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:908
-msgid "no drops the role prefix."
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:909
-msgid "Between names."
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:910
-msgid "Override the wording for this shortcode only."
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:911
-msgid "Extra CSS class on the wrapper."
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:915
-msgid "In a theme template"
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:918
-msgid "4. Change the design"
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:919
-msgid ""
-"Copy any file from the plugin's templates folder into your theme under duty-"
-"schedule-board/ and edit it there — updates will not overwrite it."
-msgstr ""
-
-#: includes/class-duty-sched-admin.php:924
-msgid ""
-"The bundled stylesheet can be switched off on the settings screen, or with "
-"this filter:"
-msgstr ""
-
-#: includes/class-duty-sched-settings.php:36
-msgid "Staff"
-msgstr ""
-
-#: includes/class-duty-sched-settings.php:37
-msgid "Category"
-msgstr ""
-
-#: includes/class-duty-sched-settings.php:38
-msgid "AM"
-msgstr ""
-
-#: includes/class-duty-sched-settings.php:39
-msgid "PM"
-msgstr ""
-
-#: includes/class-duty-sched-settings.php:40
-msgid "On duty"
-msgstr ""
-
-#: includes/class-duty-sched-settings.php:41
-msgid "On duty today"
-msgstr ""
-
-#: includes/class-duty-sched-settings.php:42
-msgid "Closed"
-msgstr ""
-
-#: includes/class-duty-sched-settings.php:44
-msgid ", "
-msgstr ""
-
-#: includes/class-duty-sched-settings.php:45
+#: includes/admin/class-duty-sched-admin-calendar.php:195
+#: includes/class-duty-sched-settings.php:69
 msgid "F j (D)"
 msgstr ""
 
-#: includes/class-duty-sched-shortcodes.php:298
-#: includes/class-duty-sched-shortcodes.php:309
-#: includes/class-duty-sched-shortcodes.php:310
-msgid "F Y"
+#: includes/admin/class-duty-sched-admin-calendar.php:234
+#: includes/admin/class-duty-sched-admin.php:78
+#: includes/admin/class-duty-sched-admin.php:79
+msgid "Duty Schedule"
 msgstr ""
 
-#: includes/class-duty-sched-staff.php:43
-#: includes/class-duty-sched-staff.php:76
-msgid "Add %s"
+#. translators: %s: date.
+#: includes/admin/class-duty-sched-admin-calendar.php:240
+msgid "%s was saved."
 msgstr ""
 
-#: includes/class-duty-sched-staff.php:45
+#: includes/admin/class-duty-sched-admin-calendar.php:242
+msgid "Last month was copied onto this month."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-calendar.php:244
+msgid "Every entry in this month was deleted."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-calendar.php:246
+msgid "The one-day changes in this month were undone. The month now follows the repeating entries."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-calendar.php:248
+msgid "This month is now shown on the site."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-calendar.php:250
+msgid "This month is hidden from the site again."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-calendar.php:252
+msgid "The note for this month was saved."
+msgstr ""
+
+#. translators: %s: link to next month.
+#: includes/admin/class-duty-sched-admin-calendar.php:263
+msgid "%s is not on the site yet. Open it, check it, then publish it."
+msgstr ""
+
+#. translators: 1: opening link tag, 2: closing link tag.
+#: includes/admin/class-duty-sched-admin-calendar.php:276
+#: includes/admin/class-duty-sched-admin-rules.php:497
+msgid "Nobody has been added yet. %1$sAdd your first entry%2$s to start filling in the calendar."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-calendar.php:301
+msgid "Month"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-calendar.php:302
+msgid "Go"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-calendar.php:308
+#: includes/admin/class-duty-sched-admin-calendar.php:694
+msgid "Print"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-calendar.php:316
+msgid "From a repeating entry"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-calendar.php:317
+msgid "Changed for that day only"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-calendar.php:318
+#: includes/admin/class-duty-sched-admin-calendar.php:332
+msgid "Click a day to change it."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-calendar.php:319
+msgid "Edit repeating entries"
+msgstr ""
+
+#. translators: 1: opening link tag, 2: closing link tag.
+#: includes/admin/class-duty-sched-admin-calendar.php:327
+msgid "Same people every week? %1$sSet up a repeating entry%2$s once and every future month is filled in automatically — no copying month by month."
+msgstr ""
+
+#. translators: %s: date.
+#. translators: %s: staff label.
+#: includes/admin/class-duty-sched-admin-calendar.php:384
+#: includes/class-duty-sched-staff.php:94
 msgid "Edit %s"
 msgstr ""
 
-#: includes/class-duty-sched-staff.php:46
+#: includes/admin/class-duty-sched-admin-calendar.php:389
+msgid "Today"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-calendar.php:477
+msgid "Copy last month"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-calendar.php:483
+msgid "Undo this month's one-day changes"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-calendar.php:485
+msgid "Clear this month"
+msgstr ""
+
+#. translators: %s: month, e.g. "December 2026".
+#: includes/admin/class-duty-sched-admin-calendar.php:498
+msgid "Note under %s"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-calendar.php:502
+msgid "e.g. We are closed from 27 December to 3 January."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-calendar.php:503
+msgid "Shown under this month's calendar on the site (and when printed). Only this month: next month starts empty."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-calendar.php:504
+msgid "Save note"
+msgstr ""
+
+#. translators: 1: [duty_today] shortcode, 2: [duty_calendar] shortcode.
+#: includes/admin/class-duty-sched-admin-calendar.php:513
+msgid "Paste %1$s into a page to show today, or %2$s to show the whole month."
+msgstr ""
+
+#. translators: %s: month, e.g. "November 2026".
+#: includes/admin/class-duty-sched-admin-calendar.php:555
+msgid "%s is shown on the site."
+msgstr ""
+
+#. translators: %s: month, e.g. "November 2026".
+#: includes/admin/class-duty-sched-admin-calendar.php:558
+msgid "%s is not published: the site shows \"being prepared\" instead of the schedule."
+msgstr ""
+
+#. translators: %s: month, e.g. "November 2026".
+#: includes/admin/class-duty-sched-admin-calendar.php:561
+msgid "%s is not on the site yet (visitors see this month only)."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-calendar.php:568
+msgid "Hide this month from the site again?"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-calendar.php:569
+msgid "Hide from the site"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-calendar.php:573
+msgid "Show this month on the site? Check that every day is right first."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-calendar.php:574
+msgid "Publish this month on the site"
+msgstr ""
+
+#. translators: %s: what the repeating entries put on this slot.
+#: includes/admin/class-duty-sched-admin-calendar.php:593
+msgid "Repeating: %s"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-calendar.php:602
+msgid "Close"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-calendar.php:615
+msgid "Add to this slot"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-calendar.php:616
+msgid "Add"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-calendar.php:628
+#: includes/admin/class-duty-sched-admin-rules.php:533
+msgid "Note (optional)"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-calendar.php:634
+msgid "Go back to repeating"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-calendar.php:641
+#: includes/admin/class-duty-sched-admin-calendar.php:642
+#: includes/admin/class-duty-sched-admin-week.php:121
+#: includes/admin/class-duty-sched-admin-week.php:146
+msgid "Cell colour"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-calendar.php:643
+msgid "As the weekday"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-calendar.php:644
+msgid "No colour"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-calendar.php:645
+msgid "This colour:"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-calendar.php:647
+msgid "Colour of this day"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-calendar.php:651
+msgid "Changes here apply to this day only. To change every week, edit the repeating entries (people) or the Weekdays screen (hours, colours)."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-calendar.php:654
+#: includes/admin/class-duty-sched-admin-rules.php:560
+msgid "Cancel"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-calendar.php:655
+msgid "Save this day"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-calendar.php:695
+msgid "A4 landscape. In the print dialog, turn on \"Background graphics\" if the colours are missing. Choose \"Save as PDF\" to get a PDF."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-calendars.php:70
+msgid "Calendar added."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-calendars.php:71
+msgid "Calendar saved."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-calendars.php:72
+msgid "Default calendar changed."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-calendars.php:73
+msgid "Calendar deleted."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-calendars.php:74
+#: includes/class-duty-sched-calendars.php:178
+#: includes/class-duty-sched-calendars.php:220
+msgid "Enter a name for the calendar."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-calendars.php:75
+#: includes/class-duty-sched-calendars.php:429
+msgid "The last calendar cannot be deleted."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-calendars.php:76
+#: includes/class-duty-sched-calendars.php:434
+msgid "The default calendar cannot be deleted. Make another calendar the default first."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-calendars.php:77
+#: includes/admin/class-duty-sched-admin.php:282
+#: includes/class-duty-sched-calendars.php:215
+#: includes/class-duty-sched-calendars.php:426
+#: includes/class-duty-sched-rules.php:244
+msgid "That calendar no longer exists."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-calendars.php:81
+#: includes/admin/class-duty-sched-admin.php:95
+#: includes/admin/class-duty-sched-admin.php:324
+#: includes/class-duty-sched-staff.php:213
+#: includes/class-duty-sched-staff.php:719
+msgid "Calendars"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-calendars.php:90
+msgid "Keep a separate schedule for each branch, site or counter. People are shared between calendars; each calendar has its own days and repeating entries. Wording and slot settings apply to all calendars."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-calendars.php:107
+#: includes/admin/class-duty-sched-admin-calendars.php:168
+msgid "Name"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-calendars.php:111
+#: includes/admin/class-duty-sched-admin-calendars.php:173
+msgid "Slug"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-calendars.php:113
+#: includes/admin/class-duty-sched-admin-calendars.php:121
+msgid "Changing the slug breaks shortcodes that use the old one; update them too."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-calendars.php:116
+msgctxt "default calendar"
+msgid "Default"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-calendars.php:130
+msgid "Open calendar"
+msgstr ""
+
+#. translators: %d: number of repeating entries.
+#: includes/admin/class-duty-sched-admin-calendars.php:136
+msgid "Repeating entries (%d)"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-calendars.php:144
+#: includes/admin/class-duty-sched-admin-week.php:169
+msgid "Save"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-calendars.php:147
+msgid "Make this the default calendar? Shortcodes without calendar=\"\" will show it."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-calendars.php:148
+msgid "Make default"
+msgstr ""
+
+#. translators: %s: calendar name.
+#: includes/admin/class-duty-sched-admin-calendars.php:153
+msgid "Delete \"%s\"? Its days and repeating entries are deleted too. This cannot be undone."
+msgstr ""
+
+#. translators: %s: calendar name.
+#: includes/admin/class-duty-sched-admin-calendars.php:154
+#: includes/admin/class-duty-sched-admin-rules.php:384
+msgid "Delete"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-calendars.php:163
+msgid "Add a calendar"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-calendars.php:170
+msgid "e.g. Downtown branch"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-calendars.php:176
+msgid "Used in the shortcode, e.g. calendar=\"downtown\". Letters, numbers and hyphens. Left empty, one is made for you."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-calendars.php:181
+msgid "Add calendar"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-help.php:21
+msgid "How to use Duty Schedule Board"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-help.php:23
+msgid "1. Add people"
+msgstr ""
+
+#. translators: %s: staff label, e.g. "Staff".
+#: includes/admin/class-duty-sched-admin-help.php:28
+msgid "Add everyone who can be on duty under \"Duty Schedule > %s\". The optional role is shown in front of the name, and \"Order\" in the Page Attributes box controls the order of the dropdowns."
+msgstr ""
+
+#. translators: %s: category label, e.g. "Category".
+#: includes/admin/class-duty-sched-admin-help.php:38
+msgid "Give each %s a colour (on its edit screen) and the names of its people are marked with it on the site, in a pale bubble or with a band (see the settings), with a legend of the colours. A person in several categories can choose which one colours them. Add a profile page URL to a person to make their name a link."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-help.php:44
+msgid "2. Set up the usual pattern"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-help.php:46
+msgid "Under \"Repeating\", register the regular schedule: every week, every other week, every 3 or 4 weeks, or chosen weeks of the month (e.g. 1st and 3rd Saturday, last Friday)."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-help.php:47
+msgid "Give an end date (\"until March 2027\") or leave it empty to repeat with no end. Future months fill themselves — nothing to copy each month."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-help.php:48
+msgid "Changing or deleting a repeating entry updates every day that was not changed by hand."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-help.php:49
+msgid "Under \"Weekdays\", set the hours of each slot and a cell colour per weekday (e.g. closed Thursdays in pink). A person whose hours differ gets their own hours on their edit screen."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-help.php:50
+msgid "On the calendar screen, a month can get a note shown under it (e.g. holiday closures), and \"Print\" gives the month on one A4 landscape page."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-help.php:53
+msgid "3. Adjust single days on the calendar"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-help.php:55
+msgid "Click a day on the calendar to change that day only — for example a substitute, or closing for a holiday. Several people can be on the same slot."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-help.php:56
+msgid "Slots with a blue line come from a repeating entry; an orange line means the day was changed by hand and wins over the repeating entry."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-help.php:57
+msgid "Tick \"Go back to repeating\" on a changed slot to drop the change."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-help.php:58
+msgid "Tick \"Closed\" for days off. Anyone assigned to a closed slot is removed when you save."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-help.php:59
+msgid "A month appears on the site only after you open it and press \"Publish this month on the site\", so visitors never take an unfinished month for the final schedule. Until then next month stays hidden, and a month that starts unpublished shows \"being prepared\" instead of the schedule. (Can be switched off in the settings.)"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-help.php:62
+msgid "4. Several calendars"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-help.php:63
+msgid "Under \"Calendars\", add one calendar per branch or counter. People are shared; in each person's screen you can limit which calendars they are offered on. Add calendar=\"slug\" to a shortcode to show that calendar; without it the default calendar is shown."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-help.php:65
+msgid "5. Show it on the site"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-help.php:69
+msgid "Shortcode"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-help.php:70
+msgid "What it shows"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-help.php:74
+msgid "Today, one row per slot."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-help.php:75
+msgid "Today on a single line — good for a header bar."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-help.php:76
+msgid "Today without the AM/PM split: everyone listed once."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-help.php:77
+msgid "The current month as a calendar, with month navigation."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-help.php:78
+msgid "Let visitors move up to two months ahead (default: this month and next only)."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-help.php:79
+msgid "No colour legend, no text-size buttons, large text. Each defaults to the settings."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-help.php:80
+msgid "One fixed month, without navigation."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-help.php:81
+msgid "Another calendar, picked by its slug (works on both shortcodes)."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-help.php:85
+msgid "Attributes of [duty_today]"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-help.php:89
+msgid "Attribute"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-help.php:90
+msgid "Default"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-help.php:91
+msgid "Description"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-help.php:95
+msgid "(default calendar)"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-help.php:95
+msgid "Slug or ID of the calendar to show."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-help.php:97
+msgid "Empty hides the heading."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-help.php:98
+msgid "no hides the date."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-help.php:99
+msgid "PHP date format."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-help.php:100
+msgid "(today)"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-help.php:100
+msgid "Show a specific day, e.g. 2026-09-01."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-help.php:101
+msgid "no drops the role prefix."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-help.php:102
+msgid "Between names."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-help.php:103
+msgid "Override the wording for this shortcode only."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-help.php:104
+msgid "Extra CSS class on the wrapper."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-help.php:105
+#: includes/admin/class-duty-sched-admin-help.php:106
+msgid "(setting)"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-help.php:105
+msgid "yes shows only the filled slots of a day; no always shows every slot."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-help.php:106
+msgid "pill puts names in a pale bubble of their category colour; band marks them with a band on the left. Also on [duty_calendar], which takes legend_position=\"above\" or \"below\" too."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-help.php:110
+msgid "In a theme template"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-help.php:113
+msgid "6. Change the design"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-help.php:114
+msgid "Copy any file from the plugin's templates folder into your theme under duty-schedule-board/ and edit it there — updates will not overwrite it."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-help.php:119
+msgid "The bundled stylesheet can be switched off on the settings screen, or with this filter:"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-rules.php:27
+msgid "1st"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-rules.php:28
+msgid "2nd"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-rules.php:29
+msgid "3rd"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-rules.php:30
+msgid "4th"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-rules.php:31
+msgid "5th"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-rules.php:32
+msgid "Last"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-rules.php:43
+msgid "Every week"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-rules.php:44
+msgid "Every other week"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-rules.php:45
+msgid "Every 3 weeks"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-rules.php:46
+msgid "Every 4 weeks"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-rules.php:47
+msgid "Monthly, on chosen weeks (e.g. 1st and 3rd)"
+msgstr ""
+
+#. translators: %s: list of weeks, e.g. "1st, 3rd".
+#: includes/admin/class-duty-sched-admin-rules.php:67
+msgid "Monthly: %s"
+msgstr ""
+
+#. translators: %s: list of weeks, e.g. "1st, 3rd".
+#: includes/admin/class-duty-sched-admin-rules.php:67
+msgctxt "list of weeks"
+msgid ", "
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-rules.php:265
+msgid "Repeating entries"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-rules.php:271
+msgid "Repeating entry added. It now appears on every matching day of the calendar."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-rules.php:272
+msgid "Repeating entry updated."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-rules.php:273
+msgid "Repeating entry deleted."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-rules.php:274
+#: includes/class-duty-sched-rules.php:256
+#: includes/class-duty-sched-rules.php:289
+#: includes/class-duty-sched-rules.php:334
+msgid "That repeating entry no longer exists."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-rules.php:282
+#: includes/admin/class-duty-sched-admin-rules.php:341
+#: includes/admin/class-duty-sched-admin-rules.php:346
+msgid "M j, Y"
+msgstr ""
+
+#. translators: %s: date.
+#: includes/admin/class-duty-sched-admin-rules.php:285
+msgid "Saved from %s on. Days before that are unchanged (the old entry now ends the day before)."
+msgstr ""
+
+#. translators: %s: date.
+#: includes/admin/class-duty-sched-admin-rules.php:288
+msgid "The entry stops from %s on. Days before that are unchanged."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-rules.php:294
+msgid "Set the usual pattern once — \"every Monday morning: Sato\", \"2nd and 4th Saturday: closed\" — and it fills every month up to the end date (or forever when there is no end date). For a single day that is different, change that day on the calendar screen: one-day changes always win."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-rules.php:298
+msgid "No repeating entries yet. Add the first one below."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-rules.php:303
+msgid "Days"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-rules.php:304
+#: includes/admin/class-duty-sched-admin-rules.php:468
+msgid "Repeat"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-rules.php:305
+#: includes/class-duty-sched-settings.php:54
+msgid "On duty"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-rules.php:306
+#: includes/admin/class-duty-sched-admin-rules.php:537
+msgid "Period"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-rules.php:307
+msgid "Next"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-rules.php:308
+msgid "Actions"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-rules.php:330
+msgctxt "list of weekdays"
+msgid ", "
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-rules.php:344
+msgid "no end"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-rules.php:353
+msgid "Ended"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-rules.php:359
+msgid "n/j (D)"
+msgstr ""
+
+#. translators: %d: number of days.
+#: includes/admin/class-duty-sched-admin-rules.php:369
+msgid "%d upcoming day changed by hand (not affected by edits here)"
+msgid_plural "%d upcoming days changed by hand (not affected by edits here)"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/admin/class-duty-sched-admin-rules.php:377
+msgid "Edit"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-rules.php:383
+msgid "Delete this repeating entry completely? Past months lose it too. To stop it from a date on and keep the past, use Edit > \"Stop from this date\" instead."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-rules.php:393
+msgid "When several entries fall on the same slot, everyone is listed together, \"closed\" wins, and notes are joined."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-rules.php:398
+msgid "Edit repeating entry"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-rules.php:398
+msgid "Add a repeating entry"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-rules.php:416
+msgid "From when should the change apply?"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-rules.php:421
+msgid "Date the change starts from"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-rules.php:422
+msgid "and after only (earlier days stay as they are)"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-rules.php:426
+msgid "The whole period, including past months"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-rules.php:428
+msgid "Use the first option when the schedule changes from some day on — for example a new doctor from next month. The calendar before that day keeps showing who was really on duty."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-rules.php:434
+#: includes/admin/class-duty-sched-admin-rules.php:437
+msgid "Day of the week"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-rules.php:450
+#: includes/admin/class-duty-sched-admin-rules.php:453
+msgid "Slot"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-rules.php:476
+msgid "Which weeks of the month"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-rules.php:484
+msgid "\"1st\" is days 1–7 of the month, \"2nd\" days 8–14, and so on. \"Last\" is the last one in the month."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-rules.php:486
+msgid "Every other week (and every 3 or 4 weeks) is counted from the week of the start date."
+msgstr ""
+
+#. translators: %s: the word used for a closed slot, e.g. "Closed".
+#: includes/admin/class-duty-sched-admin-rules.php:521
+msgid "Mark as %s"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-rules.php:530
+msgid "Note"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-rules.php:541
+msgid "From"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-rules.php:546
+msgid "Until"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-rules.php:549
+msgid "No end"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-rules.php:550
+msgid "Leave \"Until\" empty to keep repeating with no end — nothing needs to be done when a new month starts."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-rules.php:557
+msgid "Save changes"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-rules.php:557
+msgid "Add repeating entry"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-rules.php:565
+msgid "Stop this repeating entry from the chosen date on? Earlier days stay as they are."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-rules.php:566
+msgid "Stop from this date"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-settings.php:55
+msgid "Word for a person"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-settings.php:56
+msgid "Shown as the menu name and column heading. For example Staff, Doctor, Teacher or Duty officer."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-settings.php:59
+msgid "Word for a category"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-settings.php:60
+msgid "For example Department, Team or Subject."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-settings.php:63
+msgid "Name of the first slot"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-settings.php:64
+msgid "Used when the day is split in two. For example AM, Morning or Early shift."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-settings.php:67
+msgid "Name of the second slot"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-settings.php:68
+msgid "For example PM, Afternoon or Late shift."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-settings.php:71
+msgid "Name of the all-day slot"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-settings.php:72
+msgid "Used when the day is not split."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-settings.php:75
+msgid "Default heading"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-settings.php:76
+msgid "Heading of [duty_today]. The shortcode attribute title=\"\" overrides it."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-settings.php:79
+msgid "Text for a closed slot"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-settings.php:80
+msgid "For example Closed, Day off or No clinic."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-settings.php:83
+msgid "Text for a month not published yet"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-settings.php:84
+msgid "Shown on the site instead of the schedule while this month is not published."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-settings.php:87
+msgid "Text when nobody is set"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-settings.php:91
+msgid "Separator between names"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-settings.php:95
+msgid "Date format"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-settings.php:96
+msgid "PHP date format, for example \"F j (D)\"."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-settings.php:101
+msgid "Duty Schedule settings"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-settings.php:104
+msgid "Settings saved."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-settings.php:106
+msgid "Checked for updates."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-settings.php:112
+msgid "How each day is divided"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-settings.php:115
+msgid "Slots per day"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-settings.php:121
+msgid "Two slots (AM / PM)"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-settings.php:126
+msgid "One slot per day"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-settings.php:129
+msgid "Switching modes never deletes anything: entries made in the other mode stay in the database and come back if you switch again."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-settings.php:135
+msgid "Categories"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-settings.php:139
+msgid "Group people into categories"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-settings.php:144
+msgid "Next months on the site"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-settings.php:148
+msgid "Show a month on the site only after it is published"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-settings.php:151
+msgid "Repeating entries fill future months automatically, so visitors could mistake an unfinished month for the final schedule. With this on, press \"Publish this month on the site\" on the calendar screen once a month is final. Next month stays hidden until then; if a new month starts unpublished, visitors see the \"not published yet\" text instead of the schedule."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-settings.php:157
+msgid "How the site shows it"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-settings.php:160
+msgid "Category colours"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-settings.php:165
+msgid "Names in a tinted bubble, side by side"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-settings.php:166
+msgid "A band left of each name, one name per line"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-settings.php:176
+msgid "Legend:"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-settings.php:179
+msgid "Below the calendar"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-settings.php:180
+msgid "Above the calendar"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-settings.php:191
+msgid "Colours are set on each category. With bubbles, a name whose category has no colour gets a grey bubble."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-settings.php:197
+msgid "Empty slots"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-settings.php:201
+msgid "Show only the slots that have something in them"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-settings.php:204
+msgid "A day with people in the morning only shows just the morning, instead of a \"—\" row for the afternoon. A day with nothing at all still shows every slot."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-settings.php:209
+msgid "Text size of the calendar"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-settings.php:214
+msgid "Small"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-settings.php:215
+msgid "Medium"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-settings.php:216
+msgid "Large"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-settings.php:228
+msgid "Let visitors change the text size (S / M / L buttons above the calendar)"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-settings.php:231
+msgid "Visitors who pick a size keep it on their device."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-settings.php:238
+msgid "Wording"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-settings.php:240
+msgid "Leave a field empty to use the default for the site language."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-settings.php:261
+msgid "Styling"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-settings.php:264
+msgid "Bundled CSS"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-settings.php:268
+msgid "Load the plugin stylesheet on the front end"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-settings.php:271
+msgid "Turn this off if your theme styles everything itself."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-settings.php:279
+msgid "Save settings"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-settings.php:299
+msgid "Updates"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-settings.php:302
+msgid "Installed version"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-settings.php:308
+msgid "Update source"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-settings.php:318
+msgid "Releases"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-settings.php:323
+msgid "Latest release: could not be read (the repository may be private, or GitHub rate-limited the request)."
+msgstr ""
+
+#. translators: %s: version number.
+#: includes/admin/class-duty-sched-admin-settings.php:329
+msgid "Version %s is available."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-settings.php:334
+msgid "Go to Plugins to update"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-settings.php:336
+msgid "This is the latest release."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-settings.php:341
+msgid "Check now"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-settings.php:343
+msgid "Otherwise the result is cached for six hours."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-week.php:87
+#: includes/admin/class-duty-sched-admin.php:94
+msgid "Weekdays"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-week.php:91
+msgid "Saved."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-week.php:97
+msgid "Set once what is the same every week. Closed weekdays show as closed on every week; hours are shown under the weekday names (on phones, next to each slot); the colour fills the day's cell. Leave a field empty to show nothing. A single day can get another colour from its dialog on the calendar screen."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-week.php:107
+msgid "Weekday"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-week.php:108
+msgid "Closed every week"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-week.php:113
+msgid "Hours"
+msgstr ""
+
+#. translators: %s: slot label, e.g. "AM".
+#: includes/admin/class-duty-sched-admin-week.php:116
+msgid "Hours: %s"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-week.php:131
+msgctxt "weekday closed every week"
+msgid "Closed"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-week.php:139
+msgid "e.g. 8:30–11:30"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-week.php:154
+msgid "\"Closed\" closes that weekday every week, morning and afternoon. To open one of those days, use its dialog on the calendar screen."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin-week.php:156
+msgid "Pale colours keep the names readable. Closed days without a colour stay grey."
+msgstr ""
+
+#. translators: 1: opening link tag, 2: closing link tag.
+#: includes/admin/class-duty-sched-admin-week.php:161
+msgid "Closed only on some weeks (e.g. the 2nd Wednesday) or half a day? Use %1$sRepeating%2$s."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin.php:65
+#: includes/admin/class-duty-sched-admin.php:92
+msgid "Calendar"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin.php:93
+msgid "Repeating"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin.php:113
+msgid "Settings"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin.php:114
+msgid "How to use"
+msgstr ""
+
+#. translators: %s: staff name.
+#: includes/admin/class-duty-sched-admin.php:159
+msgid "Remove %s"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin.php:160
+msgid "Copy last month onto this month? Days are matched by weekday and week number."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin.php:161
+msgid "Delete every entry in this month?"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin.php:162
+msgid "Undo every one-day change in this month? The days go back to the repeating entries."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin.php:163
+msgid "This day has unsaved changes. Close without saving?"
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin.php:196
+msgid "Duty Schedule:"
+msgstr ""
+
+#. translators: 1: month, 2: list of calendar links.
+#: includes/admin/class-duty-sched-admin.php:199
+msgid "%1$s is not published, so the site shows \"being prepared\" for: %2$s. Open the calendar, check it and publish it."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin.php:233
+msgid "You are not allowed to edit the duty schedule."
+msgstr ""
+
+#: includes/admin/class-duty-sched-admin.php:333
+msgid "Manage calendars"
+msgstr ""
+
+#: includes/class-duty-sched-data.php:113
+msgid "F Y"
+msgstr ""
+
+#: includes/class-duty-sched-rules.php:154
+msgid "Choose at least one day of the week."
+msgstr ""
+
+#: includes/class-duty-sched-rules.php:166
+msgid "Choose at least one slot."
+msgstr ""
+
+#: includes/class-duty-sched-rules.php:189
+msgid "Choose which weeks of the month."
+msgstr ""
+
+#: includes/class-duty-sched-rules.php:200
+msgid "Choose who is on duty, tick \"closed\", or write a note."
+msgstr ""
+
+#: includes/class-duty-sched-rules.php:207
+msgid "Enter a valid start date."
+msgstr ""
+
+#: includes/class-duty-sched-rules.php:210
+msgid "Enter a valid end date, or leave it empty to repeat with no end."
+msgstr ""
+
+#: includes/class-duty-sched-rules.php:212
+msgid "The end date is before the start date."
+msgstr ""
+
+#: includes/class-duty-sched-rules.php:292
+#: includes/class-duty-sched-rules.php:337
+msgid "Enter the date the change starts from."
+msgstr ""
+
+#: includes/class-duty-sched-rules.php:386
+msgid "The repeating entry could not be saved."
+msgstr ""
+
+#: includes/class-duty-sched-settings.php:50
+msgid "Staff"
+msgstr ""
+
+#: includes/class-duty-sched-settings.php:51
+msgid "Category"
+msgstr ""
+
+#: includes/class-duty-sched-settings.php:52
+msgid "AM"
+msgstr ""
+
+#: includes/class-duty-sched-settings.php:53
+msgid "PM"
+msgstr ""
+
+#: includes/class-duty-sched-settings.php:55
+msgid "On duty today"
+msgstr ""
+
+#: includes/class-duty-sched-settings.php:56
+msgid "Closed"
+msgstr ""
+
+#: includes/class-duty-sched-settings.php:58
+msgid "The schedule for this month is being prepared."
+msgstr ""
+
+#: includes/class-duty-sched-settings.php:68
+msgid ", "
+msgstr ""
+
+#. translators: %s: value of the calendar attribute.
+#: includes/class-duty-sched-shortcodes.php:108
+msgid "Duty Schedule Board: no calendar called \"%s\". Check the slug under Duty Schedule > Calendars. (Only editors see this message.)"
+msgstr ""
+
+#. translators: %s: staff label, e.g. "Staff".
+#. translators: %s: category label.
+#: includes/class-duty-sched-staff.php:92
+#: includes/class-duty-sched-staff.php:124
+msgid "Add %s"
+msgstr ""
+
+#: includes/class-duty-sched-staff.php:95
 msgid "Add new"
 msgstr ""
 
-#: includes/class-duty-sched-staff.php:49
-#: includes/class-duty-sched-staff.php:78
+#. translators: %s: staff label.
+#. translators: %s: category label.
+#: includes/class-duty-sched-staff.php:98
+#: includes/class-duty-sched-staff.php:126
 msgid "Search %s"
 msgstr ""
 
-#: includes/class-duty-sched-staff.php:51
+#. translators: %s: staff label.
+#: includes/class-duty-sched-staff.php:100
 msgid "No %s found."
 msgstr ""
 
-#: includes/class-duty-sched-staff.php:96
+#: includes/class-duty-sched-staff.php:144
 msgid "Display options"
 msgstr ""
 
-#: includes/class-duty-sched-staff.php:115
+#: includes/class-duty-sched-staff.php:169
 msgid "Role / prefix"
 msgstr ""
 
-#: includes/class-duty-sched-staff.php:120
+#: includes/class-duty-sched-staff.php:174
 msgid "Optional. Shown in front of the name, e.g. \"Dr.\" or \"Manager\"."
 msgstr ""
 
-#: includes/class-duty-sched-staff.php:126
-msgid ""
-"To change the order in the dropdowns, set \"Order\" in the Page Attributes "
-"box (lowest first)."
+#: includes/class-duty-sched-staff.php:179
+msgid "Profile page"
 msgstr ""
 
-#: includes/class-duty-sched-staff.php:165
+#: includes/class-duty-sched-staff.php:184
+msgid "Optional. When set, the name on the site links to this page."
+msgstr ""
+
+#: includes/class-duty-sched-staff.php:190
+msgid "Colour on the calendar"
+msgstr ""
+
+#. translators: %s: category label, e.g. "Category".
+#: includes/class-duty-sched-staff.php:203
+msgid "This person is in several %s. Choose which one gives the colour next to the name."
+msgstr ""
+
+#: includes/class-duty-sched-staff.php:226
+msgid "Only offer this person on the ticked calendars. Leave everything unticked to offer them everywhere."
+msgstr ""
+
+#: includes/class-duty-sched-staff.php:232
+msgid "Own hours"
+msgstr ""
+
+#: includes/class-duty-sched-staff.php:235
+msgid "Only when this person's hours differ from the calendar's (Weekdays screen)"
+msgstr ""
+
+#: includes/class-duty-sched-staff.php:275
+msgid "Shown under the name on the days this person is on, e.g. \"16:30–19:30\". Leave empty to show nothing (the calendar's hours apply)."
+msgstr ""
+
+#: includes/class-duty-sched-staff.php:304
+msgid "To change the order in the dropdowns, set \"Order\" in the Page Attributes box (lowest first)."
+msgstr ""
+
+#: includes/class-duty-sched-staff.php:406
+#: includes/class-duty-sched-staff.php:421
+#: includes/class-duty-sched-staff.php:478
+msgid "Colour"
+msgstr ""
+
+#: includes/class-duty-sched-staff.php:436
+msgid "Marks the names of people in this category, on the site and in the editor (bubble or band: see the settings). Leave empty for no colour."
+msgstr ""
+
+#: includes/class-duty-sched-staff.php:711
 msgid "Role"
 msgstr ""
 
-#: includes/class-duty-sched-staff.php:172
+#: includes/class-duty-sched-staff.php:722
 msgid "Order"
 msgstr ""
 
-#: includes/class-duty-sched-staff.php:251
+#: includes/class-duty-sched-staff.php:747
+msgid "All"
+msgstr ""
+
+#. translators: 1: role or title, 2: name.
+#: includes/class-duty-sched-staff.php:888
 msgctxt "role and name"
 msgid "%1$s %2$s"
 msgstr ""
@@ -589,4 +1415,34 @@ msgstr ""
 
 #: includes/class-duty-sched-updater.php:311
 msgid "Could not rename the downloaded folder."
+msgstr ""
+
+#: templates/calendar-month.php:46
+msgid "Colours"
+msgstr ""
+
+#: templates/calendar-month.php:61
+#: templates/calendar-month.php:62
+msgid "Text size"
+msgstr ""
+
+#: templates/calendar-month.php:63
+msgctxt "text size"
+msgid "S"
+msgstr ""
+
+#: templates/calendar-month.php:64
+msgctxt "text size"
+msgid "M"
+msgstr ""
+
+#: templates/calendar-month.php:65
+msgctxt "text size"
+msgid "L"
+msgstr ""
+
+#. translators: %s: slot label, e.g. "AM".
+#: templates/calendar-month.php:85
+msgctxt "slot label before hours"
+msgid "%s:"
 msgstr ""

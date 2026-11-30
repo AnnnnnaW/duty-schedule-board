@@ -1,8 +1,9 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: Duty Schedule Board 2.1.0\n"
-"Report-Msgid-Bugs-To: https://github.com/AnnnnnaW/duty-schedule-board/issues\n"
+"Project-Id-Version: Duty Schedule Board 2.2.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/dsb\n"
+"POT-Creation-Date: 2026-11-30T02:37:55+00:00\n"
 "Language: ja_JP\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -10,472 +11,710 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Domain: duty-schedule-board\n"
 
-#: includes/class-duty-sched-admin.php:52
-#: includes/class-duty-sched-admin.php:76
-#: includes/class-duty-sched-admin.php:77
-msgid "Calendar"
-msgstr "カレンダー"
+#. Plugin Name of the plugin
+#: duty-schedule-board.php
+msgid "Duty Schedule Board"
+msgstr ""
 
-#: includes/class-duty-sched-admin.php:65
-#: includes/class-duty-sched-admin.php:66
-#: includes/class-duty-sched-admin.php:308
-msgid "Duty Schedule"
-msgstr "担当スケジュール"
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+#: duty-schedule-board.php
+msgid "https://github.com/AnnnnnaW/duty-schedule-board"
+msgstr ""
 
-#: includes/class-duty-sched-admin.php:106
-#: includes/class-duty-sched-admin.php:107
-msgid "Settings"
-msgstr "設定"
-
-#: includes/class-duty-sched-admin.php:115
-#: includes/class-duty-sched-admin.php:116
-msgid "How to use"
-msgstr "使い方"
-
-#: includes/class-duty-sched-admin.php:148
-#: includes/class-duty-sched-admin.php:540
-msgid "Remove %s"
-msgstr "%s を外す"
-
-#: includes/class-duty-sched-admin.php:149
+#. Description of the plugin
+#: duty-schedule-board.php
 msgid ""
-"Copy last month onto this month? Days are matched by weekday and week "
-"number."
-msgstr "前月の内容をこの月にコピーします（曜日と第n週が同じ日に反映）。よろしいですか？"
+"Register who is on duty each day on a monthly calendar, then show today's "
+"staff — or the whole month — anywhere with a shortcode. Works for clinics, "
+"shops, schools, support desks and anything else with a daily rota."
+msgstr ""
 
-#: includes/class-duty-sched-admin.php:150
-msgid "Delete every entry in this month?"
-msgstr "この月の登録内容をすべて削除します。よろしいですか？"
+#. Author of the plugin
+#: duty-schedule-board.php
+msgid "Anna Arakawa"
+msgstr ""
 
-#: includes/class-duty-sched-admin.php:184
-msgid "You are not allowed to edit the duty schedule."
-msgstr "スケジュールを編集する権限がありません。"
-
-#: includes/class-duty-sched-admin.php:191
+#: includes/admin/class-duty-sched-admin-calendar.php:77
 msgid "Invalid month."
 msgstr "対象の年月が不正です。"
 
-#: includes/class-duty-sched-admin.php:311
-msgid "Schedule saved."
-msgstr "スケジュールを保存しました。"
+#: includes/admin/class-duty-sched-admin-calendar.php:195
+#: includes/class-duty-sched-settings.php:69
+msgid "F j (D)"
+msgstr "n月j日（D）"
 
-#: includes/class-duty-sched-admin.php:313
-msgid "Last month was copied. Check the result, then press Save."
-msgstr "前月の内容をコピーしました。確認して「この月を保存」を押してください。"
+#: includes/admin/class-duty-sched-admin-calendar.php:234
+#: includes/admin/class-duty-sched-admin.php:78
+#: includes/admin/class-duty-sched-admin.php:79
+msgid "Duty Schedule"
+msgstr "担当スケジュール"
 
-#: includes/class-duty-sched-admin.php:315
+#. translators: %s: date.
+#: includes/admin/class-duty-sched-admin-calendar.php:240
+msgid "%s was saved."
+msgstr "%sを保存しました。"
+
+#: includes/admin/class-duty-sched-admin-calendar.php:242
+msgid "Last month was copied onto this month."
+msgstr "前月の内容をこの月にコピーしました。"
+
+#: includes/admin/class-duty-sched-admin-calendar.php:244
 msgid "Every entry in this month was deleted."
 msgstr "この月の登録内容をすべて削除しました。"
 
-#: includes/class-duty-sched-admin.php:324
+#: includes/admin/class-duty-sched-admin-calendar.php:246
+msgid ""
+"The one-day changes in this month were undone. The month now follows the "
+"repeating entries."
+msgstr "この月の個別変更を取り消しました。繰り返し設定の内容に戻っています。"
+
+#: includes/admin/class-duty-sched-admin-calendar.php:248
+msgid "This month is now shown on the site."
+msgstr "この月をサイトに公開しました。"
+
+#: includes/admin/class-duty-sched-admin-calendar.php:250
+msgid "This month is hidden from the site again."
+msgstr "この月をサイトで非公開に戻しました。"
+
+#: includes/admin/class-duty-sched-admin-calendar.php:252
+msgid "The note for this month was saved."
+msgstr "この月のお知らせを保存しました。"
+
+#. translators: %s: link to next month.
+#: includes/admin/class-duty-sched-admin-calendar.php:263
+msgid "%s is not on the site yet. Open it, check it, then publish it."
+msgstr ""
+"%sはまだサイトに公開されていません。開いて内容を確認し、公開してください。"
+
+#. translators: 1: opening link tag, 2: closing link tag.
+#: includes/admin/class-duty-sched-admin-calendar.php:276
+#: includes/admin/class-duty-sched-admin-rules.php:497
 msgid ""
 "Nobody has been added yet. %1$sAdd your first entry%2$s to start filling in "
 "the calendar."
-msgstr "まだ誰も登録されていません。%1$s最初の1人を追加%2$sするとカレンダーに入力できます。"
+msgstr ""
+"まだ誰も登録されていません。%1$s最初の1人を追加%2$sするとカレンダーに入力でき"
+"ます。"
 
-#: includes/class-duty-sched-admin.php:341
+#: includes/admin/class-duty-sched-admin-calendar.php:301
+msgid "Month"
+msgstr "月"
+
+#: includes/admin/class-duty-sched-admin-calendar.php:302
 msgid "Go"
 msgstr "表示"
 
-#: includes/class-duty-sched-admin.php:351
-msgid "Fill a weekday:"
-msgstr "曜日で一括入力："
+#: includes/admin/class-duty-sched-admin-calendar.php:308
+#: includes/admin/class-duty-sched-admin-calendar.php:694
+msgid "Print"
+msgstr "印刷"
 
-#: includes/class-duty-sched-admin.php:358
-msgid "Replace with the selection"
-msgstr "選んだ人で置き換える"
+#: includes/admin/class-duty-sched-admin-calendar.php:316
+msgid "From a repeating entry"
+msgstr "繰り返し設定から"
 
-#: includes/class-duty-sched-admin.php:359
-msgid "Add the selection"
-msgstr "選んだ人を追加する"
+#: includes/admin/class-duty-sched-admin-calendar.php:317
+msgid "Changed for that day only"
+msgstr "この日だけ変更"
 
-#: includes/class-duty-sched-admin.php:360
-msgid "Remove everyone"
-msgstr "全員外す"
+#: includes/admin/class-duty-sched-admin-calendar.php:318
+#: includes/admin/class-duty-sched-admin-calendar.php:332
+msgid "Click a day to change it."
+msgstr "日付をクリックすると、その日だけ変更できます。"
 
-#: includes/class-duty-sched-admin.php:366
-msgid "Mark as %s"
-msgstr "%sにする"
+#: includes/admin/class-duty-sched-admin-calendar.php:319
+msgid "Edit repeating entries"
+msgstr "繰り返し設定を編集"
 
-#: includes/class-duty-sched-admin.php:371
-msgid "Apply to this weekday"
-msgstr "この曜日に適用"
+#. translators: 1: opening link tag, 2: closing link tag.
+#: includes/admin/class-duty-sched-admin-calendar.php:327
+msgid ""
+"Same people every week? %1$sSet up a repeating entry%2$s once and every "
+"future month is filled in automatically — no copying month by month."
+msgstr ""
+"毎週同じ担当ですか？ %1$s繰り返し設定%2$sを一度登録すれば、この先の月にも自動"
+"で入ります。毎月コピーする必要はありません。"
 
-#: includes/class-duty-sched-admin.php:383
-msgid "Hold Ctrl (Cmd on Mac) to pick several."
-msgstr "Ctrl（Macは⌘）＋クリックで複数選択できます。"
+#. translators: %s: date.
+#. translators: %s: staff label.
+#: includes/admin/class-duty-sched-admin-calendar.php:384
+#: includes/class-duty-sched-staff.php:94
+msgid "Edit %s"
+msgstr "%sを編集"
 
-#: includes/class-duty-sched-admin.php:384
-msgid "This only changes the screen — press Save when you are done."
-msgstr "画面上で反映されるだけです。最後に「この月を保存」を押してください。"
-
-#: includes/class-duty-sched-admin.php:420
+#: includes/admin/class-duty-sched-admin-calendar.php:389
 msgid "Today"
 msgstr "本日"
 
-#: includes/class-duty-sched-admin.php:450
-msgid "Add to this slot"
-msgstr "この枠に追加"
-
-#: includes/class-duty-sched-admin.php:451
-msgid "Add"
-msgstr "追加"
-
-#: includes/class-duty-sched-admin.php:457
-msgid "Note (optional)"
-msgstr "備考（任意）"
-
-#: includes/class-duty-sched-admin.php:481
-msgid "Save this month"
-msgstr "この月を保存"
-
-#: includes/class-duty-sched-admin.php:484
+#: includes/admin/class-duty-sched-admin-calendar.php:477
 msgid "Copy last month"
 msgstr "前月からコピー"
 
-#: includes/class-duty-sched-admin.php:487
+#: includes/admin/class-duty-sched-admin-calendar.php:483
+msgid "Undo this month's one-day changes"
+msgstr "この月の個別変更を取り消す"
+
+#: includes/admin/class-duty-sched-admin-calendar.php:485
 msgid "Clear this month"
 msgstr "この月をクリア"
 
-#: includes/class-duty-sched-admin.php:497
+#. translators: %s: month, e.g. "December 2026".
+#: includes/admin/class-duty-sched-admin-calendar.php:498
+msgid "Note under %s"
+msgstr "%sのカレンダーの下に出すお知らせ"
+
+#: includes/admin/class-duty-sched-admin-calendar.php:502
+msgid "e.g. We are closed from 27 December to 3 January."
+msgstr "例：12/27〜1/3は年末年始の休診になります。"
+
+#: includes/admin/class-duty-sched-admin-calendar.php:503
+msgid ""
+"Shown under this month's calendar on the site (and when printed). Only this "
+"month: next month starts empty."
+msgstr ""
+"サイトのこの月のカレンダーの下（印刷時も）に表示します。この月だけのお知らせ"
+"で、翌月は空欄から始まります。"
+
+#: includes/admin/class-duty-sched-admin-calendar.php:504
+msgid "Save note"
+msgstr "お知らせを保存"
+
+#. translators: 1: [duty_today] shortcode, 2: [duty_calendar] shortcode.
+#: includes/admin/class-duty-sched-admin-calendar.php:513
 msgid "Paste %1$s into a page to show today, or %2$s to show the whole month."
-msgstr "固定ページに %1$s を貼ると本日分、%2$s を貼ると月間カレンダーが表示されます。"
+msgstr ""
+"固定ページに %1$s を貼ると本日分、%2$s を貼ると月間カレンダーが表示されます。"
 
-#: includes/class-duty-sched-admin.php:588
-msgid "You are not allowed to change these settings."
-msgstr "この設定を変更する権限がありません。"
+#. translators: %s: month, e.g. "November 2026".
+#: includes/admin/class-duty-sched-admin-calendar.php:555
+msgid "%s is shown on the site."
+msgstr "%sはサイトに公開中です。"
 
-#: includes/class-duty-sched-admin.php:643
-msgid "Word for a person"
-msgstr "人の呼び方"
-
-#: includes/class-duty-sched-admin.php:644
+#. translators: %s: month, e.g. "November 2026".
+#: includes/admin/class-duty-sched-admin-calendar.php:558
 msgid ""
-"Shown as the menu name and column heading. For example Staff, Doctor, "
-"Teacher or Duty officer."
-msgstr "メニュー名や見出しに使われます。例：担当者、医師、講師、当番。"
+"%s is not published: the site shows \"being prepared\" instead of the "
+"schedule."
+msgstr ""
+"%sは未公開です。サイトには担当表の代わりに「準備中」と表示されています。"
 
-#: includes/class-duty-sched-admin.php:647
-msgid "Word for a category"
-msgstr "カテゴリーの呼び方"
+#. translators: %s: month, e.g. "November 2026".
+#: includes/admin/class-duty-sched-admin-calendar.php:561
+msgid "%s is not on the site yet (visitors see this month only)."
+msgstr ""
+"%sはまだサイトに公開されていません（訪問者には今月だけが表示されます）。"
 
-#: includes/class-duty-sched-admin.php:648
-msgid "For example Department, Team or Subject."
-msgstr "例：診療科、部署、教科。"
+#: includes/admin/class-duty-sched-admin-calendar.php:568
+msgid "Hide this month from the site again?"
+msgstr "この月をサイトで非公開に戻しますか？"
 
-#: includes/class-duty-sched-admin.php:651
-msgid "Name of the first slot"
-msgstr "1つ目の枠の名前"
+#: includes/admin/class-duty-sched-admin-calendar.php:569
+msgid "Hide from the site"
+msgstr "非公開に戻す"
 
-#: includes/class-duty-sched-admin.php:652
+#: includes/admin/class-duty-sched-admin-calendar.php:573
+msgid "Show this month on the site? Check that every day is right first."
+msgstr "この月をサイトに公開しますか？ 先に各日の内容を確認してください。"
+
+#: includes/admin/class-duty-sched-admin-calendar.php:574
+msgid "Publish this month on the site"
+msgstr "この月をサイトに公開"
+
+#. translators: %s: what the repeating entries put on this slot.
+#: includes/admin/class-duty-sched-admin-calendar.php:593
+msgid "Repeating: %s"
+msgstr "繰り返し: %s"
+
+#: includes/admin/class-duty-sched-admin-calendar.php:602
+msgid "Close"
+msgstr "閉じる"
+
+#: includes/admin/class-duty-sched-admin-calendar.php:615
+msgid "Add to this slot"
+msgstr "この枠に追加"
+
+#: includes/admin/class-duty-sched-admin-calendar.php:616
+msgid "Add"
+msgstr "追加"
+
+#: includes/admin/class-duty-sched-admin-calendar.php:628
+#: includes/admin/class-duty-sched-admin-rules.php:533
+msgid "Note (optional)"
+msgstr "備考（任意）"
+
+#: includes/admin/class-duty-sched-admin-calendar.php:634
+msgid "Go back to repeating"
+msgstr "繰り返しに戻す"
+
+#: includes/admin/class-duty-sched-admin-calendar.php:641
+#: includes/admin/class-duty-sched-admin-calendar.php:642
+#: includes/admin/class-duty-sched-admin-week.php:121
+#: includes/admin/class-duty-sched-admin-week.php:146
+msgid "Cell colour"
+msgstr "マスの色"
+
+#: includes/admin/class-duty-sched-admin-calendar.php:643
+msgid "As the weekday"
+msgstr "曜日の設定どおり"
+
+#: includes/admin/class-duty-sched-admin-calendar.php:644
+msgid "No colour"
+msgstr "色なし"
+
+#: includes/admin/class-duty-sched-admin-calendar.php:645
+msgid "This colour:"
+msgstr "この色にする："
+
+#: includes/admin/class-duty-sched-admin-calendar.php:647
+msgid "Colour of this day"
+msgstr "この日の色"
+
+#: includes/admin/class-duty-sched-admin-calendar.php:651
 msgid ""
-"Used when the day is split in two. For example AM, Morning or Early shift."
-msgstr "1日を2枠に分けるときに使います。例：午前、早番。"
+"Changes here apply to this day only. To change every week, edit the "
+"repeating entries (people) or the Weekdays screen (hours, colours)."
+msgstr ""
+"ここでの変更はこの日だけに適用されます。毎週分を変えるには、繰り返し設定（担"
+"当者）または「曜日ごとの設定」画面（診療時間・色）を編集してください。"
 
-#: includes/class-duty-sched-admin.php:655
-msgid "Name of the second slot"
-msgstr "2つ目の枠の名前"
+#: includes/admin/class-duty-sched-admin-calendar.php:654
+#: includes/admin/class-duty-sched-admin-rules.php:560
+msgid "Cancel"
+msgstr "キャンセル"
 
-#: includes/class-duty-sched-admin.php:656
-msgid "For example PM, Afternoon or Late shift."
-msgstr "例：午後、遅番。"
+#: includes/admin/class-duty-sched-admin-calendar.php:655
+msgid "Save this day"
+msgstr "この日を保存"
 
-#: includes/class-duty-sched-admin.php:659
-msgid "Name of the all-day slot"
-msgstr "1日1枠のときの名前"
-
-#: includes/class-duty-sched-admin.php:660
-msgid "Used when the day is not split."
-msgstr "1日を分けない場合に使われます。"
-
-#: includes/class-duty-sched-admin.php:663
-msgid "Default heading"
-msgstr "初期の見出し"
-
-#: includes/class-duty-sched-admin.php:664
-msgid "Heading of [duty_today]. The shortcode attribute title=\"\" overrides it."
-msgstr "[duty_today] の見出しです。ショートコードの title=\"\" で個別に変更できます。"
-
-#: includes/class-duty-sched-admin.php:667
-msgid "Text for a closed slot"
-msgstr "休みのときの表示"
-
-#: includes/class-duty-sched-admin.php:668
-msgid "For example Closed, Day off or No clinic."
-msgstr "例：休診、定休日、休み。"
-
-#: includes/class-duty-sched-admin.php:671
-msgid "Text when nobody is set"
-msgstr "未登録のときの表示"
-
-#: includes/class-duty-sched-admin.php:675
-msgid "Separator between names"
-msgstr "複数名の区切り文字"
-
-#: includes/class-duty-sched-admin.php:679
-msgid "Date format"
-msgstr "日付の書式"
-
-#: includes/class-duty-sched-admin.php:680
-msgid "PHP date format, for example \"F j (D)\"."
-msgstr "PHPの日付書式です。例：n月j日（D）"
-
-#: includes/class-duty-sched-admin.php:685
-msgid "Duty Schedule settings"
-msgstr "担当スケジュールの設定"
-
-#: includes/class-duty-sched-admin.php:688
-msgid "Settings saved."
-msgstr "設定を保存しました。"
-
-#: includes/class-duty-sched-admin.php:690
-msgid "Checked for updates."
-msgstr "更新を確認しました。"
-
-#: includes/class-duty-sched-admin.php:696
-msgid "How each day is divided"
-msgstr "1日の分け方"
-
-#: includes/class-duty-sched-admin.php:699
-msgid "Slots per day"
-msgstr "1日の枠"
-
-#: includes/class-duty-sched-admin.php:705
-msgid "Two slots (AM / PM)"
-msgstr "2枠（午前・午後）"
-
-#: includes/class-duty-sched-admin.php:710
-msgid "One slot per day"
-msgstr "1日1枠"
-
-#: includes/class-duty-sched-admin.php:713
+#: includes/admin/class-duty-sched-admin-calendar.php:695
 msgid ""
-"Switching modes never deletes anything: entries made in the other mode stay "
-"in the database and come back if you switch again."
-msgstr "切り替えてもデータは消えません。もう一方のモードで入力した内容はそのまま残り、戻せば再び表示されます。"
+"A4 landscape. In the print dialog, turn on \"Background graphics\" if the "
+"colours are missing. Choose \"Save as PDF\" to get a PDF."
+msgstr ""
+"A4横向きで印刷されます。色が出ない場合は、印刷画面の「背景のグラフィック」を"
+"オンにしてください。「PDFに保存」を選ぶとPDFになります。"
 
-#: includes/class-duty-sched-admin.php:719
-msgid "Categories"
-msgstr "カテゴリー"
+#: includes/admin/class-duty-sched-admin-calendars.php:70
+msgid "Calendar added."
+msgstr "カレンダーを追加しました。"
 
-#: includes/class-duty-sched-admin.php:723
-msgid "Group people into categories"
-msgstr "カテゴリーで分類する"
+#: includes/admin/class-duty-sched-admin-calendars.php:71
+msgid "Calendar saved."
+msgstr "カレンダーを保存しました。"
 
-#: includes/class-duty-sched-admin.php:729
-msgid "Wording"
-msgstr "呼び方"
+#: includes/admin/class-duty-sched-admin-calendars.php:72
+msgid "Default calendar changed."
+msgstr "既定のカレンダーを変更しました。"
 
-#: includes/class-duty-sched-admin.php:731
-msgid "Leave a field empty to use the default for the site language."
-msgstr "空欄にすると、サイトの言語に応じた初期値が使われます。"
+#: includes/admin/class-duty-sched-admin-calendars.php:73
+msgid "Calendar deleted."
+msgstr "カレンダーを削除しました。"
 
-#: includes/class-duty-sched-admin.php:752
-msgid "Styling"
-msgstr "デザイン"
+#: includes/admin/class-duty-sched-admin-calendars.php:74
+#: includes/class-duty-sched-calendars.php:178
+#: includes/class-duty-sched-calendars.php:220
+msgid "Enter a name for the calendar."
+msgstr "カレンダー名を入力してください。"
 
-#: includes/class-duty-sched-admin.php:755
-msgid "Bundled CSS"
-msgstr "同梱のCSS"
+#: includes/admin/class-duty-sched-admin-calendars.php:75
+#: includes/class-duty-sched-calendars.php:429
+msgid "The last calendar cannot be deleted."
+msgstr "最後の1つのカレンダーは削除できません。"
 
-#: includes/class-duty-sched-admin.php:759
-msgid "Load the plugin stylesheet on the front end"
-msgstr "フロント側でプラグインのCSSを読み込む"
-
-#: includes/class-duty-sched-admin.php:762
-msgid "Turn this off if your theme styles everything itself."
-msgstr "テーマ側ですべて指定する場合はオフにしてください。"
-
-#: includes/class-duty-sched-admin.php:770
-msgid "Save settings"
-msgstr "設定を保存"
-
-#: includes/class-duty-sched-admin.php:790
-msgid "Updates"
-msgstr "更新"
-
-#: includes/class-duty-sched-admin.php:793
-msgid "Installed version"
-msgstr "現在のバージョン"
-
-#: includes/class-duty-sched-admin.php:797
-msgid "Update source"
-msgstr "更新の取得元"
-
-#: includes/class-duty-sched-admin.php:800
-msgid "Not configured — this plugin will not offer updates."
-msgstr "未設定です。このままでは更新通知は出ません。"
-
-#: includes/class-duty-sched-admin.php:802
+#: includes/admin/class-duty-sched-admin-calendars.php:76
+#: includes/class-duty-sched-calendars.php:434
 msgid ""
-"To receive updates from a GitHub repository, add this to wp-config.php:"
-msgstr "GitHubリポジトリから更新を受け取るには、wp-config.php に次を追加します："
+"The default calendar cannot be deleted. Make another calendar the default "
+"first."
+msgstr ""
+"既定のカレンダーは削除できません。先に別のカレンダーを既定にしてください。"
 
-#: includes/class-duty-sched-admin.php:814
-msgid "Releases"
-msgstr "リリース一覧"
+#: includes/admin/class-duty-sched-admin-calendars.php:77
+#: includes/admin/class-duty-sched-admin.php:282
+#: includes/class-duty-sched-calendars.php:215
+#: includes/class-duty-sched-calendars.php:426
+#: includes/class-duty-sched-rules.php:244
+msgid "That calendar no longer exists."
+msgstr "そのカレンダーは存在しません。"
 
-#: includes/class-duty-sched-admin.php:819
+#: includes/admin/class-duty-sched-admin-calendars.php:81
+#: includes/admin/class-duty-sched-admin.php:95
+#: includes/admin/class-duty-sched-admin.php:324
+#: includes/class-duty-sched-staff.php:213
+#: includes/class-duty-sched-staff.php:719
+msgid "Calendars"
+msgstr "カレンダー管理"
+
+#: includes/admin/class-duty-sched-admin-calendars.php:90
 msgid ""
-"Latest release: could not be read (the repository may be private, or GitHub "
-"rate-limited the request)."
-msgstr "最新リリースを取得できませんでした（リポジトリが非公開、またはGitHubのレート制限の可能性があります）。"
+"Keep a separate schedule for each branch, site or counter. People are shared "
+"between calendars; each calendar has its own days and repeating entries. "
+"Wording and slot settings apply to all calendars."
+msgstr ""
+"院・店舗・窓口ごとに別々のスケジュールを持てます。担当者は全カレンダー共通"
+"で、日ごとの入力と繰り返し設定はカレンダーごとに別です。呼び方や枠の設定は全"
+"カレンダー共通です。"
 
-#: includes/class-duty-sched-admin.php:825
-msgid "Version %s is available."
-msgstr "バージョン %s が公開されています。"
+#: includes/admin/class-duty-sched-admin-calendars.php:107
+#: includes/admin/class-duty-sched-admin-calendars.php:168
+msgid "Name"
+msgstr "名前"
 
-#: includes/class-duty-sched-admin.php:830
-msgid "Go to Plugins to update"
-msgstr "プラグイン画面から更新"
+#: includes/admin/class-duty-sched-admin-calendars.php:111
+#: includes/admin/class-duty-sched-admin-calendars.php:173
+msgid "Slug"
+msgstr "スラッグ"
 
-#: includes/class-duty-sched-admin.php:832
-msgid "This is the latest release."
-msgstr "最新のバージョンです。"
+#: includes/admin/class-duty-sched-admin-calendars.php:113
+#: includes/admin/class-duty-sched-admin-calendars.php:121
+msgid ""
+"Changing the slug breaks shortcodes that use the old one; update them too."
+msgstr ""
+"スラッグを変えると、古いスラッグを使っているショートコードが表示されなくなり"
+"ます。ショートコードも書き換えてください。"
 
-#: includes/class-duty-sched-admin.php:837
-msgid "Check now"
-msgstr "今すぐ確認"
+#: includes/admin/class-duty-sched-admin-calendars.php:116
+msgctxt "default calendar"
+msgid "Default"
+msgstr "既定"
 
-#: includes/class-duty-sched-admin.php:839
-msgid "Otherwise the result is cached for six hours."
-msgstr "通常は6時間キャッシュされます。"
+#: includes/admin/class-duty-sched-admin-calendars.php:130
+msgid "Open calendar"
+msgstr "カレンダーを開く"
 
-#: includes/class-duty-sched-admin.php:855
+#. translators: %d: number of repeating entries.
+#: includes/admin/class-duty-sched-admin-calendars.php:136
+msgid "Repeating entries (%d)"
+msgstr "繰り返し設定（%d件）"
+
+#: includes/admin/class-duty-sched-admin-calendars.php:144
+#: includes/admin/class-duty-sched-admin-week.php:169
+msgid "Save"
+msgstr "保存"
+
+#: includes/admin/class-duty-sched-admin-calendars.php:147
+msgid ""
+"Make this the default calendar? Shortcodes without calendar=\"\" will show "
+"it."
+msgstr ""
+"このカレンダーを既定にしますか？ calendar=\"\" を指定していないショートコード"
+"はこのカレンダーを表示するようになります。"
+
+#: includes/admin/class-duty-sched-admin-calendars.php:148
+msgid "Make default"
+msgstr "既定にする"
+
+#. translators: %s: calendar name.
+#: includes/admin/class-duty-sched-admin-calendars.php:153
+msgid ""
+"Delete \"%s\"? Its days and repeating entries are deleted too. This cannot "
+"be undone."
+msgstr ""
+"「%s」を削除しますか？ このカレンダーの入力内容と繰り返し設定も削除され、元に"
+"戻せません。"
+
+#. translators: %s: calendar name.
+#: includes/admin/class-duty-sched-admin-calendars.php:154
+#: includes/admin/class-duty-sched-admin-rules.php:384
+msgid "Delete"
+msgstr "削除"
+
+#: includes/admin/class-duty-sched-admin-calendars.php:163
+msgid "Add a calendar"
+msgstr "カレンダーを追加"
+
+#: includes/admin/class-duty-sched-admin-calendars.php:170
+msgid "e.g. Downtown branch"
+msgstr "例：平塚院"
+
+#: includes/admin/class-duty-sched-admin-calendars.php:176
+msgid ""
+"Used in the shortcode, e.g. calendar=\"downtown\". Letters, numbers and "
+"hyphens. Left empty, one is made for you."
+msgstr ""
+"ショートコードで calendar=\"hiratsuka\" のように使います。半角英数字とハイフ"
+"ン。空欄なら自動で付けます。"
+
+#: includes/admin/class-duty-sched-admin-calendars.php:181
+msgid "Add calendar"
+msgstr "カレンダーを追加"
+
+#: includes/admin/class-duty-sched-admin-help.php:21
 msgid "How to use Duty Schedule Board"
 msgstr "担当スケジュールの使い方"
 
-#: includes/class-duty-sched-admin.php:857
+#: includes/admin/class-duty-sched-admin-help.php:23
 msgid "1. Add people"
 msgstr "1. 担当する人を登録する"
 
-#: includes/class-duty-sched-admin.php:862
+#. translators: %s: staff label, e.g. "Staff".
+#: includes/admin/class-duty-sched-admin-help.php:28
 msgid ""
 "Add everyone who can be on duty under \"Duty Schedule > %s\". The optional "
-"role is shown in front of the name, and \"Order\" in the Page Attributes box"
-" controls the order of the dropdowns."
+"role is shown in front of the name, and \"Order\" in the Page Attributes box "
+"controls the order of the dropdowns."
 msgstr ""
-"「担当スケジュール > %s」から登録します。肩書きは任意で、名前の前に表示されます。選択肢の並び順は「ページ属性 > 順序」で調整できます。"
+"「担当スケジュール > %s」から登録します。肩書きは任意で、名前の前に表示されま"
+"す。選択肢の並び順は「ページ属性 > 順序」で調整できます。"
 
-#: includes/class-duty-sched-admin.php:868
-msgid "2. Fill in the calendar"
-msgstr "2. カレンダーに入力する"
-
-#: includes/class-duty-sched-admin.php:870
+#. translators: %s: category label, e.g. "Category".
+#: includes/admin/class-duty-sched-admin-help.php:38
 msgid ""
-"Pick a month, then use \"+ Add\" in each cell. Several people can be on the "
-"same slot; the order follows the order you added them."
-msgstr "月を選び、各セルの「＋ 追加」から選びます。1つの枠に何人でも登録でき、表示順は追加した順です。"
+"Give each %s a colour (on its edit screen) and the names of its people are "
+"marked with it on the site, in a pale bubble or with a band (see the "
+"settings), with a legend of the colours. A person in several categories can "
+"choose which one colours them. Add a profile page URL to a person to make "
+"their name a link."
+msgstr ""
+"%sごとに色を設定すると（編集画面で指定）、その科の担当者の名前がサイト上でそ"
+"の色で示されます（淡い色で囲む／左に帯を付ける、は設定画面で選択）。色の凡例"
+"も表示されます。複数の科に属する人は、どの科の色を使うか選べます。担当者に紹"
+"介ページのURLを入れると、サイト上の名前がリンクになります。"
 
-#: includes/class-duty-sched-admin.php:871
+#: includes/admin/class-duty-sched-admin-help.php:44
+msgid "2. Set up the usual pattern"
+msgstr "2. 決まったパターンを登録する"
+
+#: includes/admin/class-duty-sched-admin-help.php:46
+msgid ""
+"Under \"Repeating\", register the regular schedule: every week, every other "
+"week, every 3 or 4 weeks, or chosen weeks of the month (e.g. 1st and 3rd "
+"Saturday, last Friday)."
+msgstr ""
+"「繰り返し設定」で、いつものスケジュールを登録します。毎週・隔週・3週／4週ご"
+"と、または毎月の第n週（例：第1・第3土曜、最終金曜）が選べます。"
+
+#: includes/admin/class-duty-sched-admin-help.php:47
+msgid ""
+"Give an end date (\"until March 2027\") or leave it empty to repeat with no "
+"end. Future months fill themselves — nothing to copy each month."
+msgstr ""
+"終了日（例：2027年3月31日まで）を指定するか、空欄にして終わりなく繰り返しま"
+"す。先の月も自動で埋まるので、毎月のコピーは不要です。"
+
+#: includes/admin/class-duty-sched-admin-help.php:48
+msgid ""
+"Changing or deleting a repeating entry updates every day that was not "
+"changed by hand."
+msgstr ""
+"繰り返し設定を変更・削除すると、個別に変更していない日すべてに反映されます。"
+
+#: includes/admin/class-duty-sched-admin-help.php:49
+msgid ""
+"Under \"Weekdays\", set the hours of each slot and a cell colour per weekday "
+"(e.g. closed Thursdays in pink). A person whose hours differ gets their own "
+"hours on their edit screen."
+msgstr ""
+"「曜日ごとの設定」で、曜日ごとの午前・午後の診療時間とマスの色を設定します"
+"（例：休診の木曜をピンクに）。時間が違う先生は、担当者の編集画面で個別の診療"
+"時間を入れます。"
+
+#: includes/admin/class-duty-sched-admin-help.php:50
+msgid ""
+"On the calendar screen, a month can get a note shown under it (e.g. holiday "
+"closures), and \"Print\" gives the month on one A4 landscape page."
+msgstr ""
+"カレンダー画面では、その月のカレンダーの下に出すお知らせ（年末年始の休診な"
+"ど）を入力できます。「印刷」でその月をA4横1枚に印刷できます。"
+
+#: includes/admin/class-duty-sched-admin-help.php:53
+msgid "3. Adjust single days on the calendar"
+msgstr "3. 特定の日だけカレンダーで調整する"
+
+#: includes/admin/class-duty-sched-admin-help.php:55
+msgid ""
+"Click a day on the calendar to change that day only — for example a "
+"substitute, or closing for a holiday. Several people can be on the same slot."
+msgstr ""
+"カレンダーの日付をクリックすると、その日だけを変更できます（代診や臨時休診な"
+"ど）。1つの枠に複数人を入れられます。"
+
+#: includes/admin/class-duty-sched-admin-help.php:56
+msgid ""
+"Slots with a blue line come from a repeating entry; an orange line means the "
+"day was changed by hand and wins over the repeating entry."
+msgstr ""
+"青い線は繰り返し設定から入っている枠、橙の線はその日だけ変更した枠で、繰り返"
+"しより優先されます。"
+
+#: includes/admin/class-duty-sched-admin-help.php:57
+msgid "Tick \"Go back to repeating\" on a changed slot to drop the change."
+msgstr ""
+"変更した枠で「繰り返しに戻す」にチェックして保存すると、変更を取り消せます。"
+
+#: includes/admin/class-duty-sched-admin-help.php:58
 msgid ""
 "Tick \"Closed\" for days off. Anyone assigned to a closed slot is removed "
 "when you save."
 msgstr "休みの枠は「休み」にチェック。保存時に担当者は自動で外れます。"
 
-#: includes/class-duty-sched-admin.php:872
-msgid "\"Fill a weekday\" applies a selection to every matching weekday at once."
-msgstr "「曜日で一括入力」を使うと、同じ曜日にまとめて反映できます。"
-
-#: includes/class-duty-sched-admin.php:873
+#: includes/admin/class-duty-sched-admin-help.php:59
 msgid ""
-"\"Copy last month\" repeats the previous month, matching weekday and week "
-"number — the fastest way to prepare a new month."
-msgstr "「前月からコピー」は、前月と同じ曜日・同じ第n週の内容を複製します。翌月分の準備はこれが一番早いです。"
+"A month appears on the site only after you open it and press \"Publish this "
+"month on the site\", so visitors never take an unfinished month for the "
+"final schedule. Until then next month stays hidden, and a month that starts "
+"unpublished shows \"being prepared\" instead of the schedule. (Can be "
+"switched off in the settings.)"
+msgstr ""
+"月ごとに、その月を開いて「この月をサイトに公開」を押すとサイトに表示されま"
+"す。確定前の予定が患者さんに見えて誤解されるのを防ぐためです。公開するまで翌"
+"月は表示されず、未公開のまま月が替わった場合は担当表の代わりに「準備中」と表"
+"示されます。（設定でオフにできます）"
 
-#: includes/class-duty-sched-admin.php:876
-msgid "3. Show it on the site"
-msgstr "3. サイトに表示する"
+#: includes/admin/class-duty-sched-admin-help.php:62
+msgid "4. Several calendars"
+msgstr "4. 複数のカレンダー"
 
-#: includes/class-duty-sched-admin.php:880
+#: includes/admin/class-duty-sched-admin-help.php:63
+msgid ""
+"Under \"Calendars\", add one calendar per branch or counter. People are "
+"shared; in each person's screen you can limit which calendars they are "
+"offered on. Add calendar=\"slug\" to a shortcode to show that calendar; "
+"without it the default calendar is shown."
+msgstr ""
+"「カレンダー管理」で院や窓口ごとにカレンダーを追加します。担当者は共通で、各"
+"担当者の編集画面で選択肢に出すカレンダーを絞れます。ショートコードに "
+"calendar=\"スラッグ\" を付けるとそのカレンダーを表示し、付けなければ既定のカ"
+"レンダーを表示します。"
+
+#: includes/admin/class-duty-sched-admin-help.php:65
+msgid "5. Show it on the site"
+msgstr "5. サイトに表示する"
+
+#: includes/admin/class-duty-sched-admin-help.php:69
 msgid "Shortcode"
 msgstr "ショートコード"
 
-#: includes/class-duty-sched-admin.php:881
+#: includes/admin/class-duty-sched-admin-help.php:70
 msgid "What it shows"
 msgstr "表示される内容"
 
-#: includes/class-duty-sched-admin.php:885
+#: includes/admin/class-duty-sched-admin-help.php:74
 msgid "Today, one row per slot."
 msgstr "本日分を枠ごとに1行で表示。"
 
-#: includes/class-duty-sched-admin.php:886
+#: includes/admin/class-duty-sched-admin-help.php:75
 msgid "Today on a single line — good for a header bar."
 msgstr "本日分を1行で表示。ヘッダー帯などに。"
 
-#: includes/class-duty-sched-admin.php:887
+#: includes/admin/class-duty-sched-admin-help.php:76
 msgid "Today without the AM/PM split: everyone listed once."
 msgstr "午前・午後で分けず、本日の担当をまとめて表示。"
 
-#: includes/class-duty-sched-admin.php:888
+#: includes/admin/class-duty-sched-admin-help.php:77
 msgid "The current month as a calendar, with month navigation."
 msgstr "今月のカレンダー（前月・翌月の切り替え付き）。"
 
-#: includes/class-duty-sched-admin.php:889
+#: includes/admin/class-duty-sched-admin-help.php:78
+msgid ""
+"Let visitors move up to two months ahead (default: this month and next only)."
+msgstr "訪問者が2か月先まで見られるようにする（初期値は今月と翌月のみ）。"
+
+#: includes/admin/class-duty-sched-admin-help.php:79
+msgid ""
+"No colour legend, no text-size buttons, large text. Each defaults to the "
+"settings."
+msgstr ""
+"凡例なし・文字サイズボタンなし・大きい文字で表示。指定しなければ設定画面の"
+"値。"
+
+#: includes/admin/class-duty-sched-admin-help.php:80
 msgid "One fixed month, without navigation."
 msgstr "指定した月だけを、月送りなしで表示。"
 
-#: includes/class-duty-sched-admin.php:893
+#: includes/admin/class-duty-sched-admin-help.php:81
+msgid "Another calendar, picked by its slug (works on both shortcodes)."
+msgstr "別のカレンダーをスラッグで指定（どちらのショートコードでも使えます）。"
+
+#: includes/admin/class-duty-sched-admin-help.php:85
 msgid "Attributes of [duty_today]"
 msgstr "[duty_today] の属性"
 
-#: includes/class-duty-sched-admin.php:897
+#: includes/admin/class-duty-sched-admin-help.php:89
 msgid "Attribute"
 msgstr "属性"
 
-#: includes/class-duty-sched-admin.php:898
+#: includes/admin/class-duty-sched-admin-help.php:90
 msgid "Default"
 msgstr "初期値"
 
-#: includes/class-duty-sched-admin.php:899
+#: includes/admin/class-duty-sched-admin-help.php:91
 msgid "Description"
 msgstr "説明"
 
-#: includes/class-duty-sched-admin.php:904
+#: includes/admin/class-duty-sched-admin-help.php:95
+msgid "(default calendar)"
+msgstr "（既定のカレンダー）"
+
+#: includes/admin/class-duty-sched-admin-help.php:95
+msgid "Slug or ID of the calendar to show."
+msgstr "表示するカレンダーのスラッグまたはID。"
+
+#: includes/admin/class-duty-sched-admin-help.php:97
 msgid "Empty hides the heading."
 msgstr "空にすると見出しを表示しません。"
 
-#: includes/class-duty-sched-admin.php:905
+#: includes/admin/class-duty-sched-admin-help.php:98
 msgid "no hides the date."
 msgstr "no で日付を非表示。"
 
-#: includes/class-duty-sched-admin.php:906
+#: includes/admin/class-duty-sched-admin-help.php:99
 msgid "PHP date format."
 msgstr "PHPの日付書式。"
 
-#: includes/class-duty-sched-admin.php:907
+#: includes/admin/class-duty-sched-admin-help.php:100
 msgid "(today)"
 msgstr "（本日）"
 
-#: includes/class-duty-sched-admin.php:907
+#: includes/admin/class-duty-sched-admin-help.php:100
 msgid "Show a specific day, e.g. 2026-09-01."
 msgstr "特定の日を表示（例：2026-09-01）。"
 
-#: includes/class-duty-sched-admin.php:908
+#: includes/admin/class-duty-sched-admin-help.php:101
 msgid "no drops the role prefix."
 msgstr "no で肩書きを付けません。"
 
-#: includes/class-duty-sched-admin.php:909
+#: includes/admin/class-duty-sched-admin-help.php:102
 msgid "Between names."
 msgstr "複数名の区切り。"
 
-#: includes/class-duty-sched-admin.php:910
+#: includes/admin/class-duty-sched-admin-help.php:103
 msgid "Override the wording for this shortcode only."
 msgstr "このショートコードだけ文言を変更します。"
 
-#: includes/class-duty-sched-admin.php:911
+#: includes/admin/class-duty-sched-admin-help.php:104
 msgid "Extra CSS class on the wrapper."
 msgstr "外側の要素に追加するCSSクラス。"
 
-#: includes/class-duty-sched-admin.php:915
+#: includes/admin/class-duty-sched-admin-help.php:105
+#: includes/admin/class-duty-sched-admin-help.php:106
+msgid "(setting)"
+msgstr "（設定値）"
+
+#: includes/admin/class-duty-sched-admin-help.php:105
+msgid "yes shows only the filled slots of a day; no always shows every slot."
+msgstr "yes で入力のある枠だけ表示、no で常に全部の枠を表示。"
+
+#: includes/admin/class-duty-sched-admin-help.php:106
+msgid ""
+"pill puts names in a pale bubble of their category colour; band marks them "
+"with a band on the left. Also on [duty_calendar], which takes "
+"legend_position=\"above\" or \"below\" too."
+msgstr ""
+"pill で名前を診療科の淡い色で囲み、band で名前の左に色の帯を付けます。"
+"[duty_calendar] でも使え、こちらは legend_position=\"above\" / \"below\" で凡"
+"例の位置も指定できます。"
+
+#: includes/admin/class-duty-sched-admin-help.php:110
 msgid "In a theme template"
 msgstr "テンプレートに直接書く場合"
 
-#: includes/class-duty-sched-admin.php:918
-msgid "4. Change the design"
-msgstr "4. デザインを変える"
+#: includes/admin/class-duty-sched-admin-help.php:113
+msgid "6. Change the design"
+msgstr "6. デザインを変える"
 
-#: includes/class-duty-sched-admin.php:919
+#: includes/admin/class-duty-sched-admin-help.php:114
 msgid ""
 "Copy any file from the plugin's templates folder into your theme under duty-"
 "schedule-board/ and edit it there — updates will not overwrite it."
@@ -483,103 +722,946 @@ msgstr ""
 "プラグインの templates フォルダ内のファイルを、テーマの duty-schedule-board/ "
 "にコピーして編集してください。プラグインを更新しても上書きされません。"
 
-#: includes/class-duty-sched-admin.php:924
+#: includes/admin/class-duty-sched-admin-help.php:119
 msgid ""
 "The bundled stylesheet can be switched off on the settings screen, or with "
 "this filter:"
 msgstr "同梱CSSは設定画面から、または次のフィルターで停止できます："
 
-#: includes/class-duty-sched-settings.php:36
-msgid "Staff"
-msgstr "担当者"
+#: includes/admin/class-duty-sched-admin-rules.php:27
+msgid "1st"
+msgstr "第1"
 
-#: includes/class-duty-sched-settings.php:37
-msgid "Category"
-msgstr "カテゴリー"
+#: includes/admin/class-duty-sched-admin-rules.php:28
+msgid "2nd"
+msgstr "第2"
 
-#: includes/class-duty-sched-settings.php:38
-msgid "AM"
-msgstr "午前"
+#: includes/admin/class-duty-sched-admin-rules.php:29
+msgid "3rd"
+msgstr "第3"
 
-#: includes/class-duty-sched-settings.php:39
-msgid "PM"
-msgstr "午後"
+#: includes/admin/class-duty-sched-admin-rules.php:30
+msgid "4th"
+msgstr "第4"
 
-#: includes/class-duty-sched-settings.php:40
+#: includes/admin/class-duty-sched-admin-rules.php:31
+msgid "5th"
+msgstr "第5"
+
+#: includes/admin/class-duty-sched-admin-rules.php:32
+msgid "Last"
+msgstr "最終"
+
+#: includes/admin/class-duty-sched-admin-rules.php:43
+msgid "Every week"
+msgstr "毎週"
+
+#: includes/admin/class-duty-sched-admin-rules.php:44
+msgid "Every other week"
+msgstr "隔週（2週ごと）"
+
+#: includes/admin/class-duty-sched-admin-rules.php:45
+msgid "Every 3 weeks"
+msgstr "3週ごと"
+
+#: includes/admin/class-duty-sched-admin-rules.php:46
+msgid "Every 4 weeks"
+msgstr "4週ごと"
+
+#: includes/admin/class-duty-sched-admin-rules.php:47
+msgid "Monthly, on chosen weeks (e.g. 1st and 3rd)"
+msgstr "毎月（第1・第3など週を指定）"
+
+#. translators: %s: list of weeks, e.g. "1st, 3rd".
+#: includes/admin/class-duty-sched-admin-rules.php:67
+msgid "Monthly: %s"
+msgstr "毎月 %s"
+
+#. translators: %s: list of weeks, e.g. "1st, 3rd".
+#: includes/admin/class-duty-sched-admin-rules.php:67
+msgctxt "list of weeks"
+msgid ", "
+msgstr "・"
+
+#: includes/admin/class-duty-sched-admin-rules.php:265
+msgid "Repeating entries"
+msgstr "繰り返し設定"
+
+#: includes/admin/class-duty-sched-admin-rules.php:271
+msgid ""
+"Repeating entry added. It now appears on every matching day of the calendar."
+msgstr ""
+"繰り返しを追加しました。カレンダーの該当する日すべてに反映されています。"
+
+#: includes/admin/class-duty-sched-admin-rules.php:272
+msgid "Repeating entry updated."
+msgstr "繰り返しを更新しました。"
+
+#: includes/admin/class-duty-sched-admin-rules.php:273
+msgid "Repeating entry deleted."
+msgstr "繰り返しを削除しました。"
+
+#: includes/admin/class-duty-sched-admin-rules.php:274
+#: includes/class-duty-sched-rules.php:256
+#: includes/class-duty-sched-rules.php:289
+#: includes/class-duty-sched-rules.php:334
+msgid "That repeating entry no longer exists."
+msgstr "その繰り返し設定は存在しません。"
+
+#: includes/admin/class-duty-sched-admin-rules.php:282
+#: includes/admin/class-duty-sched-admin-rules.php:341
+#: includes/admin/class-duty-sched-admin-rules.php:346
+msgid "M j, Y"
+msgstr "Y年n月j日"
+
+#. translators: %s: date.
+#: includes/admin/class-duty-sched-admin-rules.php:285
+msgid ""
+"Saved from %s on. Days before that are unchanged (the old entry now ends the "
+"day before)."
+msgstr ""
+"%s以降の内容を保存しました。それより前の日はそのままです（元の設定は前日で終"
+"了になりました）。"
+
+#. translators: %s: date.
+#: includes/admin/class-duty-sched-admin-rules.php:288
+msgid "The entry stops from %s on. Days before that are unchanged."
+msgstr "%s以降はこの繰り返しをやめました。それより前の日はそのままです。"
+
+#: includes/admin/class-duty-sched-admin-rules.php:294
+msgid ""
+"Set the usual pattern once — \"every Monday morning: Sato\", \"2nd and 4th "
+"Saturday: closed\" — and it fills every month up to the end date (or forever "
+"when there is no end date). For a single day that is different, change that "
+"day on the calendar screen: one-day changes always win."
+msgstr ""
+"「毎週月曜の午前は佐藤」「第2・第4土曜は休み」のような決まったパターンを一度"
+"登録すると、終了日まで（終了日なしならずっと）毎月のカレンダーに自動で入りま"
+"す。特定の日だけ違う場合は、カレンダー画面でその日を直接変更してください。そ"
+"の日だけの変更が常に優先されます。"
+
+#: includes/admin/class-duty-sched-admin-rules.php:298
+msgid "No repeating entries yet. Add the first one below."
+msgstr "まだ繰り返し設定がありません。下のフォームから追加してください。"
+
+#: includes/admin/class-duty-sched-admin-rules.php:303
+msgid "Days"
+msgstr "曜日"
+
+#: includes/admin/class-duty-sched-admin-rules.php:304
+#: includes/admin/class-duty-sched-admin-rules.php:468
+msgid "Repeat"
+msgstr "繰り返し"
+
+#: includes/admin/class-duty-sched-admin-rules.php:305
+#: includes/class-duty-sched-settings.php:54
 msgid "On duty"
 msgstr "担当"
 
-#: includes/class-duty-sched-settings.php:41
-msgid "On duty today"
-msgstr "本日の担当"
+#: includes/admin/class-duty-sched-admin-rules.php:306
+#: includes/admin/class-duty-sched-admin-rules.php:537
+msgid "Period"
+msgstr "期間"
 
-#: includes/class-duty-sched-settings.php:42
-msgid "Closed"
-msgstr "休み"
+#: includes/admin/class-duty-sched-admin-rules.php:307
+msgid "Next"
+msgstr "次の予定"
 
-#: includes/class-duty-sched-settings.php:44
+#: includes/admin/class-duty-sched-admin-rules.php:308
+msgid "Actions"
+msgstr "操作"
+
+#: includes/admin/class-duty-sched-admin-rules.php:330
+msgctxt "list of weekdays"
 msgid ", "
-msgstr "、"
+msgstr "・"
 
-#: includes/class-duty-sched-settings.php:45
-msgid "F j (D)"
-msgstr "n月j日（D）"
+#: includes/admin/class-duty-sched-admin-rules.php:344
+msgid "no end"
+msgstr "終了日なし"
 
-#: includes/class-duty-sched-shortcodes.php:298
-#: includes/class-duty-sched-shortcodes.php:309
-#: includes/class-duty-sched-shortcodes.php:310
+#: includes/admin/class-duty-sched-admin-rules.php:353
+msgid "Ended"
+msgstr "終了済み"
+
+#: includes/admin/class-duty-sched-admin-rules.php:359
+msgid "n/j (D)"
+msgstr "n/j(D)"
+
+#. translators: %d: number of days.
+#: includes/admin/class-duty-sched-admin-rules.php:369
+msgid "%d upcoming day changed by hand (not affected by edits here)"
+msgid_plural "%d upcoming days changed by hand (not affected by edits here)"
+msgstr[0] ""
+"今後、手動で変更した日が %d 日あります（ここでの編集は反映されません）"
+
+#: includes/admin/class-duty-sched-admin-rules.php:377
+msgid "Edit"
+msgstr "編集"
+
+#: includes/admin/class-duty-sched-admin-rules.php:383
+msgid ""
+"Delete this repeating entry completely? Past months lose it too. To stop it "
+"from a date on and keep the past, use Edit > \"Stop from this date\" instead."
+msgstr ""
+"この繰り返しを完全に削除しますか？ 過去の月からも消えます。過去は残してある日"
+"からやめたい場合は、「編集」→「この日以降をやめる」を使ってください。"
+
+#: includes/admin/class-duty-sched-admin-rules.php:393
+msgid ""
+"When several entries fall on the same slot, everyone is listed together, "
+"\"closed\" wins, and notes are joined."
+msgstr ""
+"同じ枠に複数の繰り返しが重なると、担当者はまとめて表示され、「休み」が優先、"
+"備考はつなげて表示されます。"
+
+#: includes/admin/class-duty-sched-admin-rules.php:398
+msgid "Edit repeating entry"
+msgstr "繰り返しを編集"
+
+#: includes/admin/class-duty-sched-admin-rules.php:398
+msgid "Add a repeating entry"
+msgstr "繰り返しを追加"
+
+#: includes/admin/class-duty-sched-admin-rules.php:416
+msgid "From when should the change apply?"
+msgstr "いつから変更しますか？"
+
+#: includes/admin/class-duty-sched-admin-rules.php:421
+msgid "Date the change starts from"
+msgstr "変更を始める日"
+
+#: includes/admin/class-duty-sched-admin-rules.php:422
+msgid "and after only (earlier days stay as they are)"
+msgstr "以降だけ変更する（それより前の日はそのまま）"
+
+#: includes/admin/class-duty-sched-admin-rules.php:426
+msgid "The whole period, including past months"
+msgstr "開始日からすべて変更する（過去の月の表示も変わります）"
+
+#: includes/admin/class-duty-sched-admin-rules.php:428
+msgid ""
+"Use the first option when the schedule changes from some day on — for "
+"example a new doctor from next month. The calendar before that day keeps "
+"showing who was really on duty."
+msgstr ""
+"「来月から担当が変わる」のような場合は上を選んでください。その日より前のカレ"
+"ンダーには、実際に担当していた人がそのまま残ります。"
+
+#: includes/admin/class-duty-sched-admin-rules.php:434
+#: includes/admin/class-duty-sched-admin-rules.php:437
+msgid "Day of the week"
+msgstr "曜日"
+
+#: includes/admin/class-duty-sched-admin-rules.php:450
+#: includes/admin/class-duty-sched-admin-rules.php:453
+msgid "Slot"
+msgstr "枠"
+
+#: includes/admin/class-duty-sched-admin-rules.php:476
+msgid "Which weeks of the month"
+msgstr "何週目か"
+
+#: includes/admin/class-duty-sched-admin-rules.php:484
+msgid ""
+"\"1st\" is days 1–7 of the month, \"2nd\" days 8–14, and so on. \"Last\" is "
+"the last one in the month."
+msgstr ""
+"「第1」は1〜7日、「第2」は8〜14日…にあたる曜日です。「最終」はその月の最後の"
+"該当曜日です。"
+
+#: includes/admin/class-duty-sched-admin-rules.php:486
+msgid ""
+"Every other week (and every 3 or 4 weeks) is counted from the week of the "
+"start date."
+msgstr "隔週（3週・4週ごと）は、開始日の週を1回目として数えます。"
+
+#. translators: %s: the word used for a closed slot, e.g. "Closed".
+#: includes/admin/class-duty-sched-admin-rules.php:521
+msgid "Mark as %s"
+msgstr "%sにする"
+
+#: includes/admin/class-duty-sched-admin-rules.php:530
+msgid "Note"
+msgstr "備考"
+
+#: includes/admin/class-duty-sched-admin-rules.php:541
+msgid "From"
+msgstr "開始"
+
+#: includes/admin/class-duty-sched-admin-rules.php:546
+msgid "Until"
+msgstr "終了"
+
+#: includes/admin/class-duty-sched-admin-rules.php:549
+msgid "No end"
+msgstr "終了日なしにする"
+
+#: includes/admin/class-duty-sched-admin-rules.php:550
+msgid ""
+"Leave \"Until\" empty to keep repeating with no end — nothing needs to be "
+"done when a new month starts."
+msgstr ""
+"「終了」を空欄にすると終わりなく繰り返します。月が変わっても作業は不要です。"
+
+#: includes/admin/class-duty-sched-admin-rules.php:557
+msgid "Save changes"
+msgstr "変更を保存"
+
+#: includes/admin/class-duty-sched-admin-rules.php:557
+msgid "Add repeating entry"
+msgstr "繰り返しを追加"
+
+#: includes/admin/class-duty-sched-admin-rules.php:565
+msgid ""
+"Stop this repeating entry from the chosen date on? Earlier days stay as they "
+"are."
+msgstr ""
+"選んだ日以降、この繰り返しをやめますか？ それより前の日はそのままです。"
+
+#: includes/admin/class-duty-sched-admin-rules.php:566
+msgid "Stop from this date"
+msgstr "この日以降をやめる"
+
+#: includes/admin/class-duty-sched-admin-settings.php:55
+msgid "Word for a person"
+msgstr "人の呼び方"
+
+#: includes/admin/class-duty-sched-admin-settings.php:56
+msgid ""
+"Shown as the menu name and column heading. For example Staff, Doctor, "
+"Teacher or Duty officer."
+msgstr "メニュー名や見出しに使われます。例：担当者、医師、講師、当番。"
+
+#: includes/admin/class-duty-sched-admin-settings.php:59
+msgid "Word for a category"
+msgstr "カテゴリーの呼び方"
+
+#: includes/admin/class-duty-sched-admin-settings.php:60
+msgid "For example Department, Team or Subject."
+msgstr "例：診療科、部署、教科。"
+
+#: includes/admin/class-duty-sched-admin-settings.php:63
+msgid "Name of the first slot"
+msgstr "1つ目の枠の名前"
+
+#: includes/admin/class-duty-sched-admin-settings.php:64
+msgid ""
+"Used when the day is split in two. For example AM, Morning or Early shift."
+msgstr "1日を2枠に分けるときに使います。例：午前、早番。"
+
+#: includes/admin/class-duty-sched-admin-settings.php:67
+msgid "Name of the second slot"
+msgstr "2つ目の枠の名前"
+
+#: includes/admin/class-duty-sched-admin-settings.php:68
+msgid "For example PM, Afternoon or Late shift."
+msgstr "例：午後、遅番。"
+
+#: includes/admin/class-duty-sched-admin-settings.php:71
+msgid "Name of the all-day slot"
+msgstr "1日1枠のときの名前"
+
+#: includes/admin/class-duty-sched-admin-settings.php:72
+msgid "Used when the day is not split."
+msgstr "1日を分けない場合に使われます。"
+
+#: includes/admin/class-duty-sched-admin-settings.php:75
+msgid "Default heading"
+msgstr "初期の見出し"
+
+#: includes/admin/class-duty-sched-admin-settings.php:76
+msgid ""
+"Heading of [duty_today]. The shortcode attribute title=\"\" overrides it."
+msgstr ""
+"[duty_today] の見出しです。ショートコードの title=\"\" で個別に変更できます。"
+
+#: includes/admin/class-duty-sched-admin-settings.php:79
+msgid "Text for a closed slot"
+msgstr "休みのときの表示"
+
+#: includes/admin/class-duty-sched-admin-settings.php:80
+msgid "For example Closed, Day off or No clinic."
+msgstr "例：休診、定休日、休み。"
+
+#: includes/admin/class-duty-sched-admin-settings.php:83
+msgid "Text for a month not published yet"
+msgstr "未公開の月に出す文言"
+
+#: includes/admin/class-duty-sched-admin-settings.php:84
+msgid ""
+"Shown on the site instead of the schedule while this month is not published."
+msgstr "今月が未公開のあいだ、サイトで担当表の代わりに表示します。"
+
+#: includes/admin/class-duty-sched-admin-settings.php:87
+msgid "Text when nobody is set"
+msgstr "未登録のときの表示"
+
+#: includes/admin/class-duty-sched-admin-settings.php:91
+msgid "Separator between names"
+msgstr "複数名の区切り文字"
+
+#: includes/admin/class-duty-sched-admin-settings.php:95
+msgid "Date format"
+msgstr "日付の書式"
+
+#: includes/admin/class-duty-sched-admin-settings.php:96
+msgid "PHP date format, for example \"F j (D)\"."
+msgstr "PHPの日付書式です。例：n月j日（D）"
+
+#: includes/admin/class-duty-sched-admin-settings.php:101
+msgid "Duty Schedule settings"
+msgstr "担当スケジュールの設定"
+
+#: includes/admin/class-duty-sched-admin-settings.php:104
+msgid "Settings saved."
+msgstr "設定を保存しました。"
+
+#: includes/admin/class-duty-sched-admin-settings.php:106
+msgid "Checked for updates."
+msgstr "更新を確認しました。"
+
+#: includes/admin/class-duty-sched-admin-settings.php:112
+msgid "How each day is divided"
+msgstr "1日の分け方"
+
+#: includes/admin/class-duty-sched-admin-settings.php:115
+msgid "Slots per day"
+msgstr "1日の枠"
+
+#: includes/admin/class-duty-sched-admin-settings.php:121
+msgid "Two slots (AM / PM)"
+msgstr "2枠（午前・午後）"
+
+#: includes/admin/class-duty-sched-admin-settings.php:126
+msgid "One slot per day"
+msgstr "1日1枠"
+
+#: includes/admin/class-duty-sched-admin-settings.php:129
+msgid ""
+"Switching modes never deletes anything: entries made in the other mode stay "
+"in the database and come back if you switch again."
+msgstr ""
+"切り替えてもデータは消えません。もう一方のモードで入力した内容はそのまま残"
+"り、戻せば再び表示されます。"
+
+#: includes/admin/class-duty-sched-admin-settings.php:135
+msgid "Categories"
+msgstr "カテゴリー"
+
+#: includes/admin/class-duty-sched-admin-settings.php:139
+msgid "Group people into categories"
+msgstr "カテゴリーで分類する"
+
+#: includes/admin/class-duty-sched-admin-settings.php:144
+msgid "Next months on the site"
+msgstr "翌月以降の公開"
+
+#: includes/admin/class-duty-sched-admin-settings.php:148
+msgid "Show a month on the site only after it is published"
+msgstr "「公開」した月だけサイトに表示する"
+
+#: includes/admin/class-duty-sched-admin-settings.php:151
+msgid ""
+"Repeating entries fill future months automatically, so visitors could "
+"mistake an unfinished month for the final schedule. With this on, press "
+"\"Publish this month on the site\" on the calendar screen once a month is "
+"final. Next month stays hidden until then; if a new month starts "
+"unpublished, visitors see the \"not published yet\" text instead of the "
+"schedule."
+msgstr ""
+"繰り返し設定は先の月にも自動で入るため、まだ確定していない月を確定した予定と"
+"誤解される恐れがあります。オンにすると、カレンダー画面で「この月をサイトに公"
+"開」を押した月だけが表示されます。公開するまで翌月は表示されず、未公開のまま"
+"月が替わった場合は担当表の代わりに「未公開の月に出す文言」が表示されます。"
+
+#: includes/admin/class-duty-sched-admin-settings.php:157
+msgid "How the site shows it"
+msgstr "サイトでの見せ方"
+
+#: includes/admin/class-duty-sched-admin-settings.php:160
+msgid "Category colours"
+msgstr "診療科の色の見せ方"
+
+#: includes/admin/class-duty-sched-admin-settings.php:165
+msgid "Names in a tinted bubble, side by side"
+msgstr "名前を淡い色で囲み、横に並べる"
+
+#: includes/admin/class-duty-sched-admin-settings.php:166
+msgid "A band left of each name, one name per line"
+msgstr "名前の左に色の帯、1行に1人"
+
+#: includes/admin/class-duty-sched-admin-settings.php:176
+msgid "Legend:"
+msgstr "凡例の位置："
+
+#: includes/admin/class-duty-sched-admin-settings.php:179
+msgid "Below the calendar"
+msgstr "カレンダーの下"
+
+#: includes/admin/class-duty-sched-admin-settings.php:180
+msgid "Above the calendar"
+msgstr "カレンダーの上"
+
+#: includes/admin/class-duty-sched-admin-settings.php:191
+msgid ""
+"Colours are set on each category. With bubbles, a name whose category has no "
+"colour gets a grey bubble."
+msgstr ""
+"色はカテゴリーごとに設定します。囲む表示では、色のないカテゴリーの人はグレー"
+"で囲みます。"
+
+#: includes/admin/class-duty-sched-admin-settings.php:197
+msgid "Empty slots"
+msgstr "空の枠"
+
+#: includes/admin/class-duty-sched-admin-settings.php:201
+msgid "Show only the slots that have something in them"
+msgstr "入力のある枠だけ表示する"
+
+#: includes/admin/class-duty-sched-admin-settings.php:204
+msgid ""
+"A day with people in the morning only shows just the morning, instead of a "
+"\"—\" row for the afternoon. A day with nothing at all still shows every "
+"slot."
+msgstr ""
+"午前だけ担当者が入っている日は午前だけを表示し、午後の「—」の行を出しません。"
+"何も入っていない日は従来どおり全部の枠を表示します。"
+
+#: includes/admin/class-duty-sched-admin-settings.php:209
+msgid "Text size of the calendar"
+msgstr "カレンダーの文字サイズ"
+
+#: includes/admin/class-duty-sched-admin-settings.php:214
+msgid "Small"
+msgstr "小"
+
+#: includes/admin/class-duty-sched-admin-settings.php:215
+msgid "Medium"
+msgstr "中"
+
+#: includes/admin/class-duty-sched-admin-settings.php:216
+msgid "Large"
+msgstr "大"
+
+#: includes/admin/class-duty-sched-admin-settings.php:228
+msgid ""
+"Let visitors change the text size (S / M / L buttons above the calendar)"
+msgstr ""
+"訪問者が文字サイズを変えられるようにする（カレンダーの上に 小／中／大 ボタ"
+"ン）"
+
+#: includes/admin/class-duty-sched-admin-settings.php:231
+msgid "Visitors who pick a size keep it on their device."
+msgstr "選んだサイズは、その人の端末に記憶されます。"
+
+#: includes/admin/class-duty-sched-admin-settings.php:238
+msgid "Wording"
+msgstr "呼び方"
+
+#: includes/admin/class-duty-sched-admin-settings.php:240
+msgid "Leave a field empty to use the default for the site language."
+msgstr "空欄にすると、サイトの言語に応じた初期値が使われます。"
+
+#: includes/admin/class-duty-sched-admin-settings.php:261
+msgid "Styling"
+msgstr "デザイン"
+
+#: includes/admin/class-duty-sched-admin-settings.php:264
+msgid "Bundled CSS"
+msgstr "同梱のCSS"
+
+#: includes/admin/class-duty-sched-admin-settings.php:268
+msgid "Load the plugin stylesheet on the front end"
+msgstr "フロント側でプラグインのCSSを読み込む"
+
+#: includes/admin/class-duty-sched-admin-settings.php:271
+msgid "Turn this off if your theme styles everything itself."
+msgstr "テーマ側ですべて指定する場合はオフにしてください。"
+
+#: includes/admin/class-duty-sched-admin-settings.php:279
+msgid "Save settings"
+msgstr "設定を保存"
+
+#: includes/admin/class-duty-sched-admin-settings.php:299
+msgid "Updates"
+msgstr "更新"
+
+#: includes/admin/class-duty-sched-admin-settings.php:302
+msgid "Installed version"
+msgstr "現在のバージョン"
+
+#: includes/admin/class-duty-sched-admin-settings.php:308
+msgid "Update source"
+msgstr "更新の取得元"
+
+#: includes/admin/class-duty-sched-admin-settings.php:318
+msgid "Releases"
+msgstr "リリース一覧"
+
+#: includes/admin/class-duty-sched-admin-settings.php:323
+msgid ""
+"Latest release: could not be read (the repository may be private, or GitHub "
+"rate-limited the request)."
+msgstr ""
+"最新リリースを取得できませんでした（リポジトリが非公開、またはGitHubのレート"
+"制限の可能性があります）。"
+
+#. translators: %s: version number.
+#: includes/admin/class-duty-sched-admin-settings.php:329
+msgid "Version %s is available."
+msgstr "バージョン %s が公開されています。"
+
+#: includes/admin/class-duty-sched-admin-settings.php:334
+msgid "Go to Plugins to update"
+msgstr "プラグイン画面から更新"
+
+#: includes/admin/class-duty-sched-admin-settings.php:336
+msgid "This is the latest release."
+msgstr "最新のバージョンです。"
+
+#: includes/admin/class-duty-sched-admin-settings.php:341
+msgid "Check now"
+msgstr "今すぐ確認"
+
+#: includes/admin/class-duty-sched-admin-settings.php:343
+msgid "Otherwise the result is cached for six hours."
+msgstr "通常は6時間キャッシュされます。"
+
+#: includes/admin/class-duty-sched-admin-week.php:87
+#: includes/admin/class-duty-sched-admin.php:94
+msgid "Weekdays"
+msgstr "曜日ごとの設定"
+
+#: includes/admin/class-duty-sched-admin-week.php:91
+msgid "Saved."
+msgstr "保存しました。"
+
+#: includes/admin/class-duty-sched-admin-week.php:97
+msgid ""
+"Set once what is the same every week. Closed weekdays show as closed on "
+"every week; hours are shown under the weekday names (on phones, next to each "
+"slot); the colour fills the day's cell. Leave a field empty to show nothing. "
+"A single day can get another colour from its dialog on the calendar screen."
+msgstr ""
+"毎週同じことを一度だけ設定します。休診にした曜日は毎週休診になります。診療時"
+"間は曜日名の下（スマホでは各枠の横）に、色はその日のマスに表示されます。空欄"
+"なら何も表示しません。特定の日だけ色を変えるには、カレンダー画面でその日をク"
+"リックしてください。"
+
+#: includes/admin/class-duty-sched-admin-week.php:107
+msgid "Weekday"
+msgstr "曜日"
+
+#: includes/admin/class-duty-sched-admin-week.php:108
+msgid "Closed every week"
+msgstr "毎週休診"
+
+#: includes/admin/class-duty-sched-admin-week.php:113
+msgid "Hours"
+msgstr "診療時間"
+
+#. translators: %s: slot label, e.g. "AM".
+#: includes/admin/class-duty-sched-admin-week.php:116
+msgid "Hours: %s"
+msgstr "診療時間（%s）"
+
+#: includes/admin/class-duty-sched-admin-week.php:131
+msgctxt "weekday closed every week"
+msgid "Closed"
+msgstr "休診"
+
+#: includes/admin/class-duty-sched-admin-week.php:139
+msgid "e.g. 8:30–11:30"
+msgstr "例：8:30〜11:30"
+
+#: includes/admin/class-duty-sched-admin-week.php:154
+msgid ""
+"\"Closed\" closes that weekday every week, morning and afternoon. To open "
+"one of those days, use its dialog on the calendar screen."
+msgstr ""
+"「休診」にチェックした曜日は、毎週、午前・午後とも休診になります。その曜日の"
+"うち1日だけ診療する場合は、カレンダー画面でその日をクリックして担当者を入れて"
+"ください。"
+
+#: includes/admin/class-duty-sched-admin-week.php:156
+msgid ""
+"Pale colours keep the names readable. Closed days without a colour stay grey."
+msgstr ""
+"名前が読みやすいよう、淡い色がおすすめです。色を設定していない休診日は、これ"
+"までどおりグレーになります。"
+
+#. translators: 1: opening link tag, 2: closing link tag.
+#: includes/admin/class-duty-sched-admin-week.php:161
+msgid ""
+"Closed only on some weeks (e.g. the 2nd Wednesday) or half a day? Use "
+"%1$sRepeating%2$s."
+msgstr ""
+"第2水曜だけ・午後だけなどの休診は、%1$s繰り返し設定%2$sで登録してください。"
+
+#: includes/admin/class-duty-sched-admin.php:65
+#: includes/admin/class-duty-sched-admin.php:92
+msgid "Calendar"
+msgstr "カレンダー"
+
+#: includes/admin/class-duty-sched-admin.php:93
+msgid "Repeating"
+msgstr "繰り返し設定"
+
+#: includes/admin/class-duty-sched-admin.php:113
+msgid "Settings"
+msgstr "設定"
+
+#: includes/admin/class-duty-sched-admin.php:114
+msgid "How to use"
+msgstr "使い方"
+
+#. translators: %s: staff name.
+#: includes/admin/class-duty-sched-admin.php:159
+msgid "Remove %s"
+msgstr "%s を外す"
+
+#: includes/admin/class-duty-sched-admin.php:160
+msgid ""
+"Copy last month onto this month? Days are matched by weekday and week number."
+msgstr ""
+"前月の内容をこの月にコピーします（曜日と第n週が同じ日に反映）。よろしいです"
+"か？"
+
+#: includes/admin/class-duty-sched-admin.php:161
+msgid "Delete every entry in this month?"
+msgstr "この月の登録内容をすべて削除します。よろしいですか？"
+
+#: includes/admin/class-duty-sched-admin.php:162
+msgid ""
+"Undo every one-day change in this month? The days go back to the repeating "
+"entries."
+msgstr ""
+"この月の「その日だけの変更」をすべて取り消しますか？ 各日は繰り返し設定の内容"
+"に戻ります。"
+
+#: includes/admin/class-duty-sched-admin.php:163
+msgid "This day has unsaved changes. Close without saving?"
+msgstr "この日の変更が保存されていません。保存せずに閉じますか？"
+
+#: includes/admin/class-duty-sched-admin.php:196
+msgid "Duty Schedule:"
+msgstr "担当スケジュール："
+
+#. translators: 1: month, 2: list of calendar links.
+#: includes/admin/class-duty-sched-admin.php:199
+msgid ""
+"%1$s is not published, so the site shows \"being prepared\" for: %2$s. Open "
+"the calendar, check it and publish it."
+msgstr ""
+"%1$sが未公開のため、サイトでは次のカレンダーが「準備中」と表示されています："
+"%2$s。カレンダーを開いて確認し、公開してください。"
+
+#: includes/admin/class-duty-sched-admin.php:233
+msgid "You are not allowed to edit the duty schedule."
+msgstr "スケジュールを編集する権限がありません。"
+
+#: includes/admin/class-duty-sched-admin.php:333
+msgid "Manage calendars"
+msgstr "カレンダーを管理"
+
+#: includes/class-duty-sched-data.php:113
 msgid "F Y"
 msgstr "Y年n月"
 
-#: includes/class-duty-sched-staff.php:43
-#: includes/class-duty-sched-staff.php:76
+#: includes/class-duty-sched-rules.php:154
+msgid "Choose at least one day of the week."
+msgstr "曜日を1つ以上選んでください。"
+
+#: includes/class-duty-sched-rules.php:166
+msgid "Choose at least one slot."
+msgstr "枠を1つ以上選んでください。"
+
+#: includes/class-duty-sched-rules.php:189
+msgid "Choose which weeks of the month."
+msgstr "第何週かを選んでください。"
+
+#: includes/class-duty-sched-rules.php:200
+msgid "Choose who is on duty, tick \"closed\", or write a note."
+msgstr "担当者を選ぶか、「休み」にチェックするか、備考を入力してください。"
+
+#: includes/class-duty-sched-rules.php:207
+msgid "Enter a valid start date."
+msgstr "正しい開始日を入力してください。"
+
+#: includes/class-duty-sched-rules.php:210
+msgid "Enter a valid end date, or leave it empty to repeat with no end."
+msgstr "正しい終了日を入力するか、空欄にして終わりなしにしてください。"
+
+#: includes/class-duty-sched-rules.php:212
+msgid "The end date is before the start date."
+msgstr "終了日が開始日より前になっています。"
+
+#: includes/class-duty-sched-rules.php:292
+#: includes/class-duty-sched-rules.php:337
+msgid "Enter the date the change starts from."
+msgstr "変更を始める日を入力してください。"
+
+#: includes/class-duty-sched-rules.php:386
+msgid "The repeating entry could not be saved."
+msgstr "繰り返し設定を保存できませんでした。"
+
+#: includes/class-duty-sched-settings.php:50
+msgid "Staff"
+msgstr "担当者"
+
+#: includes/class-duty-sched-settings.php:51
+msgid "Category"
+msgstr "カテゴリー"
+
+#: includes/class-duty-sched-settings.php:52
+msgid "AM"
+msgstr "午前"
+
+#: includes/class-duty-sched-settings.php:53
+msgid "PM"
+msgstr "午後"
+
+#: includes/class-duty-sched-settings.php:55
+msgid "On duty today"
+msgstr "本日の担当"
+
+#: includes/class-duty-sched-settings.php:56
+msgid "Closed"
+msgstr "休み"
+
+#: includes/class-duty-sched-settings.php:58
+msgid "The schedule for this month is being prepared."
+msgstr "この月の担当表は準備中です。"
+
+#: includes/class-duty-sched-settings.php:68
+msgid ", "
+msgstr "、"
+
+#. translators: %s: value of the calendar attribute.
+#: includes/class-duty-sched-shortcodes.php:108
+msgid ""
+"Duty Schedule Board: no calendar called \"%s\". Check the slug under Duty "
+"Schedule > Calendars. (Only editors see this message.)"
+msgstr ""
+"Duty Schedule Board：「%s」というカレンダーはありません。担当スケジュール > "
+"カレンダー管理 でスラッグを確認してください。（このメッセージは編集者にだけ表"
+"示されます）"
+
+#. translators: %s: staff label, e.g. "Staff".
+#. translators: %s: category label.
+#: includes/class-duty-sched-staff.php:92
+#: includes/class-duty-sched-staff.php:124
 msgid "Add %s"
 msgstr "%sを追加"
 
-#: includes/class-duty-sched-staff.php:45
-msgid "Edit %s"
-msgstr "%sを編集"
-
-#: includes/class-duty-sched-staff.php:46
+#: includes/class-duty-sched-staff.php:95
 msgid "Add new"
 msgstr "新規追加"
 
-#: includes/class-duty-sched-staff.php:49
-#: includes/class-duty-sched-staff.php:78
+#. translators: %s: staff label.
+#. translators: %s: category label.
+#: includes/class-duty-sched-staff.php:98
+#: includes/class-duty-sched-staff.php:126
 msgid "Search %s"
 msgstr "%sを検索"
 
-#: includes/class-duty-sched-staff.php:51
+#. translators: %s: staff label.
+#: includes/class-duty-sched-staff.php:100
 msgid "No %s found."
 msgstr "%sが登録されていません。"
 
-#: includes/class-duty-sched-staff.php:96
+#: includes/class-duty-sched-staff.php:144
 msgid "Display options"
 msgstr "表示設定"
 
-#: includes/class-duty-sched-staff.php:115
+#: includes/class-duty-sched-staff.php:169
 msgid "Role / prefix"
 msgstr "肩書き"
 
-#: includes/class-duty-sched-staff.php:120
+#: includes/class-duty-sched-staff.php:174
 msgid "Optional. Shown in front of the name, e.g. \"Dr.\" or \"Manager\"."
 msgstr "任意。名前の前に表示されます（例：院長、店長）。"
 
-#: includes/class-duty-sched-staff.php:126
+#: includes/class-duty-sched-staff.php:179
+msgid "Profile page"
+msgstr "紹介ページ"
+
+#: includes/class-duty-sched-staff.php:184
+msgid "Optional. When set, the name on the site links to this page."
+msgstr "任意。入力すると、サイト上の名前がこのページへのリンクになります。"
+
+#: includes/class-duty-sched-staff.php:190
+msgid "Colour on the calendar"
+msgstr "カレンダーでの色"
+
+#. translators: %s: category label, e.g. "Category".
+#: includes/class-duty-sched-staff.php:203
+msgid ""
+"This person is in several %s. Choose which one gives the colour next to the "
+"name."
+msgstr ""
+"この人は複数の%sに属しています。名前の横の色にどれを使うか選んでください。"
+
+#: includes/class-duty-sched-staff.php:226
+msgid ""
+"Only offer this person on the ticked calendars. Leave everything unticked to "
+"offer them everywhere."
+msgstr "この人を出すカレンダーを選びます（チェックなし＝すべてのカレンダー）。"
+
+#: includes/class-duty-sched-staff.php:232
+msgid "Own hours"
+msgstr "個別の診療時間"
+
+#: includes/class-duty-sched-staff.php:235
+msgid ""
+"Only when this person's hours differ from the calendar's (Weekdays screen)"
+msgstr ""
+"この先生だけ時間が違う場合のみ入力（通常の時間は「曜日ごとの設定」で設定）"
+
+#: includes/class-duty-sched-staff.php:275
+msgid ""
+"Shown under the name on the days this person is on, e.g. \"16:30–19:30\". "
+"Leave empty to show nothing (the calendar's hours apply)."
+msgstr ""
+"担当日に、名前の下に表示します（例：16:30〜19:30）。空欄なら何も表示せず、カ"
+"レンダーの診療時間が適用されます。"
+
+#: includes/class-duty-sched-staff.php:304
 msgid ""
 "To change the order in the dropdowns, set \"Order\" in the Page Attributes "
 "box (lowest first)."
-msgstr "選択肢の並び順は、右側「ページ属性」の「順序」で調整できます（小さい順）。"
+msgstr ""
+"選択肢の並び順は、右側「ページ属性」の「順序」で調整できます（小さい順）。"
 
-#: includes/class-duty-sched-staff.php:165
+#: includes/class-duty-sched-staff.php:406
+#: includes/class-duty-sched-staff.php:421
+#: includes/class-duty-sched-staff.php:478
+msgid "Colour"
+msgstr "色"
+
+#: includes/class-duty-sched-staff.php:436
+msgid ""
+"Marks the names of people in this category, on the site and in the editor "
+"(bubble or band: see the settings). Leave empty for no colour."
+msgstr ""
+"このカテゴリーの担当者の名前を、サイトと管理画面でこの色で示します（囲む／帯"
+"は設定画面で選択）。空欄なら色なし。"
+
+#: includes/class-duty-sched-staff.php:711
 msgid "Role"
 msgstr "肩書き"
 
-#: includes/class-duty-sched-staff.php:172
+#: includes/class-duty-sched-staff.php:722
 msgid "Order"
 msgstr "順序"
 
-#: includes/class-duty-sched-staff.php:251
+#: includes/class-duty-sched-staff.php:747
+msgid "All"
+msgstr "すべて"
+
+#. translators: 1: role or title, 2: name.
+#: includes/class-duty-sched-staff.php:888
 msgctxt "role and name"
 msgid "%1$s %2$s"
 msgstr "%1$s %2$s"
@@ -595,3 +1677,32 @@ msgstr "リリースノートはありません。"
 #: includes/class-duty-sched-updater.php:311
 msgid "Could not rename the downloaded folder."
 msgstr "ダウンロードしたフォルダの名前を変更できませんでした。"
+
+#: templates/calendar-month.php:46
+msgid "Colours"
+msgstr "色の凡例"
+
+#: templates/calendar-month.php:61 templates/calendar-month.php:62
+msgid "Text size"
+msgstr "文字サイズ"
+
+#: templates/calendar-month.php:63
+msgctxt "text size"
+msgid "S"
+msgstr "小"
+
+#: templates/calendar-month.php:64
+msgctxt "text size"
+msgid "M"
+msgstr "中"
+
+#: templates/calendar-month.php:65
+msgctxt "text size"
+msgid "L"
+msgstr "大"
+
+#. translators: %s: slot label, e.g. "AM".
+#: templates/calendar-month.php:85
+msgctxt "slot label before hours"
+msgid "%s:"
+msgstr "%s："

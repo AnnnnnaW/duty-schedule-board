@@ -18,161 +18,6 @@
 	margin-left: auto;
 }
 
-.dsb-bulk {
-	display: flex;
-	align-items: center;
-	gap: 10px;
-	flex-wrap: wrap;
-	padding: 10px 14px;
-	margin-bottom: 12px;
-	background: #fff;
-	border: 1px solid #ccd0d4;
-	border-radius: 4px;
-}
-
-.dsb-bulk {
-	display: block;
-}
-
-.dsb-bulk__row {
-	display: flex;
-	align-items: flex-start;
-	gap: 10px;
-	flex-wrap: wrap;
-}
-
-.dsb-bulk__row + .dsb-bulk__row {
-	margin-top: 10px;
-	padding-top: 10px;
-	border-top: 1px solid #f0f0f1;
-}
-
-.dsb-bulk__row:first-child {
-	align-items: center;
-}
-
-.dsb-bulk__pick {
-	display: flex;
-	align-items: flex-start;
-	gap: 6px;
-	font-size: 12px;
-	font-weight: 600;
-}
-
-.dsb-bulk__pick select {
-	min-width: 170px;
-	font-size: 12px;
-}
-
-.dsb-bulk .description {
-	margin: 0;
-	align-self: center;
-}
-
-table.dsb-calendar-edit {
-	width: 100%;
-	border-collapse: collapse;
-	background: #fff;
-	table-layout: fixed;
-}
-
-table.dsb-calendar-edit th {
-	padding: 6px 4px;
-	font-size: 13px;
-	background: #f1f3f5;
-	border: 1px solid #ccd0d4;
-}
-
-table.dsb-calendar-edit td {
-	vertical-align: top;
-	padding: 6px;
-	border: 1px solid #ccd0d4;
-	height: 118px;
-}
-
-table.dsb-calendar-edit td.dsb-empty {
-	background: #fafafa;
-}
-
-table.dsb-calendar-edit .dsb-sun {
-	color: #c0392b;
-}
-
-table.dsb-calendar-edit .dsb-sat {
-	color: #2b6cb0;
-}
-
-td.dsb-today-cell {
-	background: #fffbe6;
-	box-shadow: inset 0 0 0 2px #f0b849;
-}
-
-.dsb-cell__head {
-	display: flex;
-	align-items: center;
-	gap: 6px;
-	margin-bottom: 4px;
-}
-
-.dsb-cell__day {
-	font-size: 14px;
-	font-weight: 700;
-}
-
-.dsb-cell__badge {
-	font-size: 10px;
-	padding: 1px 5px;
-	color: #7a5100;
-	background: #ffe08a;
-	border-radius: 8px;
-}
-
-.dsb-slot {
-	margin-top: 5px;
-	padding-top: 4px;
-	border-top: 1px dashed #dcdcde;
-	color: #1d2327;
-}
-
-.dsb-slot:first-of-type {
-	border-top: 0;
-	padding-top: 0;
-}
-
-.dsb-slot__head {
-	display: flex;
-	align-items: center;
-	justify-content: space-between;
-	gap: 4px;
-}
-
-.dsb-slot__label {
-	font-size: 11px;
-	font-weight: 600;
-	color: #50575e;
-}
-
-.dsb-slot__closed {
-	font-size: 11px;
-	white-space: nowrap;
-	color: #50575e;
-}
-
-.dsb-slot__closed input {
-	margin: 0 2px 0 0;
-}
-
-.dsb-slot__staff {
-	display: flex;
-	flex-wrap: wrap;
-	gap: 3px;
-	margin: 3px 0;
-}
-
-.dsb-slot__staff:empty {
-	margin: 0;
-}
-
 .dsb-chip {
 	display: inline-flex;
 	align-items: center;
@@ -212,45 +57,6 @@ td.dsb-today-cell {
 	background: #b32d2e;
 }
 
-.dsb-slot__add {
-	width: 100%;
-	max-width: 100%;
-	font-size: 11px;
-	min-height: 24px;
-	line-height: 1.4;
-	padding: 0 20px 0 6px;
-	color: #50575e;
-}
-
-.dsb-slot__note {
-	width: 100%;
-	margin-top: 3px;
-	font-size: 11px;
-	min-height: 24px;
-	padding: 0 6px;
-}
-
-.dsb-slot.is-closed .dsb-slot__staff,
-.dsb-slot.is-closed .dsb-slot__add {
-	opacity: .4;
-}
-
-.dsb-slot.is-closed .dsb-slot__head {
-	color: #b32d2e;
-}
-
-.dsb-actions {
-	display: flex;
-	align-items: center;
-	gap: 10px;
-	margin: 18px 0;
-	position: sticky;
-	bottom: 0;
-	padding: 10px 0;
-	background: #f0f0f1;
-	z-index: 5;
-}
-
 .button.dsb-danger {
 	color: #b32d2e;
 	border-color: #b32d2e;
@@ -262,12 +68,784 @@ td.dsb-today-cell {
 	border-left: 4px solid #72aee6;
 }
 
-@media (max-width: 1100px) {
-	table.dsb-calendar-edit td {
-		height: auto;
+.dsb-title-cal {
+	margin-left: 8px;
+	font-size: 0.75em;
+	font-weight: 400;
+	color: #50575e;
+}
+
+.dsb-tabs {
+	margin-bottom: 4px;
+}
+
+.dsb-tabs__manage {
+	display: inline-block;
+	margin: 8px 0 0 12px;
+	font-size: 13px;
+}
+
+.dsb-legend {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 16px;
+	margin: 0 0 10px;
+	font-size: 12px;
+}
+
+.dsb-legend__item {
+	padding-left: 8px;
+	border-left: 3px solid;
+}
+
+.dsb-legend__item--rule {
+	border-color: #72aee6;
+}
+
+.dsb-legend__item--override {
+	border-color: #f0a33a;
+}
+
+.dsb-hint--rules {
+	margin-bottom: 12px;
+	border-left-color: #00a32a;
+}
+
+.dsb-lead {
+	max-width: 820px;
+	font-size: 14px;
+}
+
+.dsb-rule-table {
+	max-width: 1100px;
+}
+
+.dsb-rule-table td {
+	vertical-align: middle;
+}
+
+.dsb-rule-table tr.is-editing td {
+	background: #fff8e5;
+}
+
+.dsb-rule-table tr.is-over td {
+	opacity: .55;
+}
+
+.dsb-rule-actions {
+	white-space: nowrap;
+}
+
+.dsb-rule-actions form {
+	display: inline;
+}
+
+.dsb-muted {
+	color: #646970;
+}
+
+.dsb-checks {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px 16px;
+}
+
+.dsb-checks label {
+	white-space: nowrap;
+}
+
+.dsb-checks.is-disabled {
+	opacity: .45;
+}
+
+.dsb-checks--staff {
+	max-width: 820px;
+}
+
+.dsb-rule-monthweeks {
+	margin-top: 10px;
+	padding: 8px 12px;
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+	max-width: 620px;
+}
+
+.dsb-rule-monthweeks[hidden],
+.dsb-rule-weeklyhelp[hidden] {
+	display: none;
+}
+
+.dsb-rule-monthweeks legend {
+	padding: 0 4px;
+	font-weight: 600;
+}
+
+.dsb-rule-monthweeks .description {
+	flex-basis: 100%;
+	margin: 2px 0 0;
+}
+
+.dsb-rule-form .dsb-sun {
+	color: #c0392b;
+}
+
+.dsb-rule-form .dsb-sat {
+	color: #2b6cb0;
+}
+
+.dsb-rule-until {
+	margin-left: 14px;
+}
+
+/* Calendars */
+.dsb-cal-list {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+	gap: 14px;
+	max-width: 1100px;
+	margin: 16px 0 24px;
+}
+
+.dsb-cal-card {
+	padding: 14px 16px;
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+}
+
+.dsb-cal-card.is-default {
+	border-color: #72aee6;
+	box-shadow: 0 0 0 1px #72aee6;
+}
+
+.dsb-cal-card__fields {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: flex-end;
+	gap: 10px;
+}
+
+.dsb-cal-card__fields label span {
+	display: block;
+	margin-bottom: 2px;
+	font-size: 12px;
+	color: #50575e;
+}
+
+.dsb-cal-card__fields input {
+	width: 150px;
+}
+
+.dsb-cal-card__codes code {
+	display: inline-block;
+	margin: 0 4px 4px 0;
+	font-size: 12px;
+}
+
+.dsb-cal-card__meta {
+	font-size: 13px;
+}
+
+.dsb-cal-card__actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+	margin-bottom: 0;
+}
+
+.dsb-badge {
+	padding: 2px 8px;
+	font-size: 11px;
+	color: #0a4b78;
+	background: #e7f2fb;
+	border-radius: 10px;
+}
+
+/* ------------------------------------------------------------------
+ * Month view (read only; click a day to edit)
+ * ------------------------------------------------------------------ */
+table.dsb-month-grid {
+	width: 100%;
+	border-collapse: collapse;
+	table-layout: fixed;
+	background: #fff;
+}
+
+table.dsb-month-grid th {
+	padding: 6px 4px;
+	font-size: 13px;
+	background: #f1f3f5;
+	border: 1px solid #dcdcde;
+}
+
+table.dsb-month-grid th.dsb-sun,
+.dsb-month-grid__day.dsb-sun .dsb-day__num {
+	color: #c0392b;
+}
+
+table.dsb-month-grid th.dsb-sat,
+.dsb-month-grid__day.dsb-sat .dsb-day__num {
+	color: #2b6cb0;
+}
+
+table.dsb-month-grid td {
+	height: 96px;
+	padding: 0;
+	vertical-align: top;
+	border: 1px solid #dcdcde;
+}
+
+.dsb-month-grid__blank {
+	background: #f6f7f7;
+}
+
+.dsb-day {
+	display: block;
+	width: 100%;
+	height: 100%;
+	min-height: 96px;
+	padding: 6px 7px 8px;
+	font: inherit;
+	text-align: left;
+	color: #1d2327;
+	background: transparent;
+	border: 0;
+	cursor: pointer;
+}
+
+.dsb-day:hover {
+	background: #f0f6fc;
+}
+
+.dsb-day:focus-visible {
+	outline: 2px solid #2271b1;
+	outline-offset: -2px;
+}
+
+.dsb-month-grid__day.is-past .dsb-day {
+	color: #787c82;
+}
+
+.dsb-month-grid__day.is-today {
+	background: #fffbe6;
+	box-shadow: inset 0 0 0 2px #f0b849;
+}
+
+.dsb-month-grid__day.is-just-saved {
+	animation: dsb-flash 1.6s ease-out;
+}
+
+@keyframes dsb-flash {
+	from {
+		background: #d7f0dc;
+	}
+}
+
+.dsb-day__head {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	margin-bottom: 4px;
+}
+
+.dsb-day__num {
+	font-size: 14px;
+	font-weight: 700;
+}
+
+.dsb-day__dow {
+	display: none;
+	font-size: 12px;
+	color: #646970;
+}
+
+.dsb-day__badge {
+	padding: 1px 6px;
+	font-size: 10px;
+	color: #7a5100;
+	background: #ffe08a;
+	border-radius: 8px;
+}
+
+.dsb-day__slot {
+	display: block;
+	margin-top: 3px;
+	padding-left: 6px;
+	font-size: 12px;
+	line-height: 1.45;
+	border-left: 3px solid transparent;
+}
+
+.dsb-day__slot.is-rule {
+	border-left-color: #72aee6;
+}
+
+.dsb-day__slot.is-override {
+	border-left-color: #f0a33a;
+}
+
+.dsb-day__period {
+	margin-right: 4px;
+	font-size: 11px;
+	font-weight: 600;
+	color: #50575e;
+}
+
+.dsb-day__slot.is-empty .dsb-day__names {
+	color: #a7aaad;
+}
+
+.dsb-day__note {
+	display: block;
+	font-size: 11px;
+	color: #646970;
+}
+
+.dsb-month-tools {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin: 14px 0;
+}
+
+.dsb-legend__hint {
+	color: #646970;
+}
+
+/* Closed: a whole day greyed out, or one slot on a grey band. */
+.dsb-month-grid__day.is-closed-day {
+	background-color: #eceef1;
+}
+
+.dsb-month-grid__day.is-closed-day .dsb-day:hover {
+	background: rgba(240, 246, 252, .7);
+}
+
+.dsb-month-grid__day.is-closed-day .dsb-day__num {
+	color: #8c939b !important;
+}
+
+.dsb-month-grid__day.is-closed-day.is-today {
+	background-color: #f3ecd2;
+}
+
+/* Plain text, as on the site: a day off should not stand out. */
+.dsb-day__closed {
+	display: inline-block;
+	font-size: 12px;
+	font-weight: 600;
+	color: #6b7178;
+}
+
+.dsb-day__slot.is-closed {
+	background: #eceef1;
+	border-radius: 0 3px 3px 0;
+}
+
+.dsb-day__slot.is-closed .dsb-day__names {
+	font-weight: 600;
+	color: #6b7178;
+}
+
+/* ------------------------------------------------------------------
+ * Edit-one-day dialog
+ * ------------------------------------------------------------------ */
+.dsb-dialog {
+	width: min(520px, calc(100vw - 32px));
+	max-height: calc(100vh - 64px);
+	padding: 0;
+	border: 0;
+	border-radius: 8px;
+	box-shadow: 0 12px 40px rgba(0, 0, 0, .25);
+}
+
+.dsb-dialog::backdrop {
+	background: rgba(0, 0, 0, .4);
+}
+
+.dsb-dialog__form {
+	padding: 18px 20px 16px;
+}
+
+.dsb-dialog__head {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	margin-bottom: 8px;
+}
+
+.dsb-dialog__title {
+	margin: 0;
+	font-size: 18px;
+}
+
+.dsb-dialog__close {
+	width: 32px;
+	height: 32px;
+	font-size: 22px;
+	line-height: 1;
+	color: #50575e;
+	background: transparent;
+	border: 0;
+	border-radius: 4px;
+	cursor: pointer;
+}
+
+.dsb-dialog__close:hover {
+	background: #f0f0f1;
+}
+
+.dsb-edit-slot {
+	margin: 0 0 12px;
+	padding: 10px 12px 12px;
+	border: 1px solid #dcdcde;
+	border-left-width: 4px;
+	border-radius: 4px;
+}
+
+.dsb-edit-slot.is-rule {
+	border-left-color: #72aee6;
+}
+
+.dsb-edit-slot.is-override {
+	border-left-color: #f0a33a;
+}
+
+.dsb-edit-slot__label {
+	padding: 0 4px;
+	font-weight: 600;
+}
+
+.dsb-edit-slot__staff {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px;
+	min-height: 4px;
+	margin-bottom: 8px;
+}
+
+.dsb-edit-slot__staff .dsb-chip {
+	font-size: 13px;
+}
+
+.dsb-edit-slot__row {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px 14px;
+	margin-bottom: 8px;
+}
+
+.dsb-edit-slot__add {
+	min-width: 180px;
+}
+
+.dsb-edit-slot.is-closed .dsb-edit-slot__staff {
+	opacity: .4;
+}
+
+.dsb-edit-slot.is-closed .dsb-edit-slot__closed {
+	font-weight: 600;
+	color: #b32d2e;
+}
+
+.dsb-edit-slot__base {
+	margin-top: 8px;
+	padding-top: 8px;
+	font-size: 12px;
+	color: #50575e;
+	border-top: 1px dashed #dcdcde;
+}
+
+.dsb-edit-slot__base[hidden] {
+	display: none;
+}
+
+.dsb-edit-slot__revert {
+	display: block;
+	margin-top: 4px;
+	font-weight: 600;
+}
+
+.dsb-edit-slot.is-reverting .dsb-edit-slot__staff,
+.dsb-edit-slot.is-reverting .dsb-edit-slot__row,
+.dsb-edit-slot.is-reverting .dsb-edit-slot__note {
+	opacity: .35;
+}
+
+.dsb-dialog__help {
+	margin: 4px 0 12px;
+}
+
+.dsb-dialog__actions {
+	display: flex;
+	justify-content: flex-end;
+	gap: 8px;
+}
+
+/* ------------------------------------------------------------------
+ * Narrow screens: the month becomes a list of days
+ * ------------------------------------------------------------------ */
+@media (max-width: 782px) {
+	table.dsb-month-grid,
+	table.dsb-month-grid tbody,
+	table.dsb-month-grid tr,
+	table.dsb-month-grid td {
+		display: block;
+		width: 100%;
 	}
 
-	.dsb-chip {
-		font-size: 10px;
+	table.dsb-month-grid thead,
+	.dsb-month-grid__blank {
+		display: none;
 	}
+
+	table.dsb-month-grid td {
+		height: auto;
+		border-width: 0 0 1px;
+	}
+
+	.dsb-day {
+		display: grid;
+		grid-template-columns: 64px 1fr;
+		gap: 2px 10px;
+		min-height: 0;
+		padding: 10px 12px;
+	}
+
+	.dsb-day__head {
+		grid-row: span 4;
+		flex-direction: column;
+		align-items: flex-start;
+		gap: 0;
+		margin: 0;
+	}
+
+	.dsb-day__num {
+		font-size: 18px;
+	}
+
+	.dsb-day__dow {
+		display: inline;
+	}
+
+	.dsb-day__slot {
+		margin: 0;
+		font-size: 14px;
+	}
+
+	.dsb-jump {
+		margin-left: 0;
+	}
+
+	.dsb-dialog__actions .button {
+		min-height: 40px;
+	}
+}
+
+/* "From when?" when editing a rule that already has past days */
+.dsb-scope {
+	max-width: 820px;
+	margin: 6px 0 4px;
+	padding: 12px 16px;
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-left: 4px solid #f0a33a;
+	border-radius: 4px;
+}
+
+.dsb-scope legend {
+	padding: 0 4px;
+	font-size: 14px;
+	font-weight: 600;
+}
+
+.dsb-scope__option {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 6px;
+	margin: 6px 0;
+}
+
+.dsb-scope .description {
+	margin: 6px 0 0;
+}
+
+#dsb-rule-start-wrap[hidden] {
+	display: none;
+}
+
+.dsb-rule-end-btn {
+	margin-left: 12px !important;
+}
+
+.dsb-override-count {
+	display: inline-block;
+	margin-top: 2px;
+	padding-left: 6px;
+	font-size: 12px;
+	color: #8a4b00;
+	border-left: 3px solid #f0a33a;
+}
+
+/* Publish a future month */
+.dsb-publish {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 10px 14px;
+	margin: 0 0 12px;
+	padding: 10px 14px;
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-left: 4px solid #a7aaad;
+	border-radius: 4px;
+}
+
+.dsb-publish.is-hidden {
+	border-left-color: #dba617;
+	background: #fcf9e8;
+}
+
+.dsb-publish.is-published {
+	border-left-color: #00a32a;
+}
+
+.dsb-publish__state {
+	font-weight: 600;
+}
+
+.dsb-publish.is-urgent {
+	border-left-color: #d63638;
+	background: #fcf0f1;
+}
+
+/* Category colour next to names */
+.dsb-day__person {
+	display: block;
+}
+
+.dsb-day__person.has-color {
+	padding-left: 5px;
+	border-left: 3px solid var(--dsb-person-color);
+}
+
+.dsb-chip.has-color {
+	border-left: 4px solid var(--dsb-person-color);
+}
+
+.dsb-day__slot.is-closed .dsb-day__names {
+	display: inline;
+}
+
+/* ---------- the day's colour, month note, print link ---------- */
+.dsb-month-grid__day.has-cell-color {
+	background-color: var(--dsb-cell-color);
+}
+
+.dsb-month-grid__day.is-dark-cell .dsb-day,
+.dsb-month-grid__day.is-dark-cell .dsb-day * {
+	color: #fff !important;
+}
+
+.dsb-wrap .dsb-print-link {
+	margin-left: auto;
+}
+
+.dsb-wrap .dsb-print-link .dashicons {
+	margin: 3px 2px 0 -2px;
+	font-size: 16px;
+}
+
+.dsb-month-note {
+	max-width: 760px;
+	margin: 1.5em 0;
+}
+
+.dsb-month-note__label {
+	display: block;
+	margin-bottom: .4em;
+	font-weight: 600;
+}
+
+.dsb-month-note .description {
+	margin: .3em 0 .6em;
+}
+
+.dsb-edit-color {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: .5em;
+	margin: 0 0 1em;
+	padding: .6em .8em;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+}
+
+.dsb-edit-color input[type="color"] {
+	width: 3em;
+	height: 2em;
+	padding: 0;
+	border: 1px solid #8c8f94;
+	border-radius: 3px;
+}
+
+.dsb-edit-color__week {
+	display: inline-block;
+	width: 2.4em;
+	height: 1.4em;
+	border: 1px solid #c3c4c7;
+	border-radius: 3px;
+}
+
+.dsb-edit-color [hidden] {
+	display: none;
+}
+
+/* ---------- Weekdays screen ---------- */
+.dsb-week-table {
+	max-width: 900px;
+}
+
+.dsb-week-table th,
+.dsb-week-table td {
+	vertical-align: middle;
+}
+
+.dsb-week-table .dsb-week-hours {
+	width: 100%;
+	max-width: 14em;
+}
+
+.dsb-week-table th.dsb-sun {
+	color: #b32d2e;
+}
+
+.dsb-week-table th.dsb-sat {
+	color: #2271b1;
+}
+
+/* ---------- a person's own hours (staff screen) ---------- */
+.dsb-staff-hours summary {
+	cursor: pointer;
+	color: #2271b1;
+}
+
+.dsb-staff-hours__table {
+	margin-top: .6em;
+	border-collapse: collapse;
+}
+
+.dsb-staff-hours__table th,
+.dsb-staff-hours__table td {
+	padding: 2px 6px 2px 0;
+	text-align: left;
+}
+
+.dsb-staff-hours__input {
+	width: 11em;
 }

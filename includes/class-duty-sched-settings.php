@@ -22,6 +22,20 @@ class Duty_Sched_Settings {
 	/** A single slot per day. */
 	const MODE_ALLDAY = 'allday';
 
+	/** On/off settings (stored as 0/1, never follow a translated default). */
+	const FLAGS = array( 'enable_group', 'load_css', 'require_publish', 'hide_empty', 'font_switcher' );
+
+	/**
+	 * Settings with a fixed set of values; the first one is the default.
+	 * Anything else falls back to the default.
+	 */
+	const CHOICES = array(
+		'slot_mode'       => array( self::MODE_AM_PM, self::MODE_ALLDAY ),
+		'font_size'       => array( 'm', 's', 'l' ),
+		'name_style'      => array( 'pill', 'band' ),
+		'legend_position' => array( 'below', 'above' ),
+	);
+
 	/** Runtime cache of the merged settings. */
 	private static $cache = null;
 
@@ -32,7 +46,7 @@ class Duty_Sched_Settings {
 	 */
 	public static function defaults() {
 		return array(
-			'slot_mode'    => self::MODE_AM_PM,
+			'slot_mode'    => self::CHOICES['slot_mode'][0],
 			'staff_label'  => __( 'Staff', 'duty-schedule-board' ),
 			'group_label'  => __( 'Category', 'duty-schedule-board' ),
 			'label_am'     => __( 'AM', 'duty-schedule-board' ),
@@ -41,10 +55,22 @@ class Duty_Sched_Settings {
 			'front_title'  => __( 'On duty today', 'duty-schedule-board' ),
 			'closed_text'  => __( 'Closed', 'duty-schedule-board' ),
 			'empty_text'   => '—',
+			'pending_text' => __( 'The schedule for this month is being prepared.', 'duty-schedule-board' ),
+			'font_size'    => self::CHOICES['font_size'][0],
+			// How a name is marked with its category colour: a tinted "pill" or a band on the left.
+			'name_style'   => self::CHOICES['name_style'][0],
+			// Colour legend above or below the month calendar.
+			'legend_position' => self::CHOICES['legend_position'][0],
+			// Show only the filled slots of a day (no "—" rows).
+			'hide_empty'   => 1,
+			// Small / medium / large buttons on the month calendar.
+			'font_switcher' => 1,
 			'separator'    => __( ', ', 'duty-schedule-board' ),
 			'date_format'  => __( 'F j (D)', 'duty-schedule-board' ),
 			'enable_group' => 1,
 			'load_css'     => 1,
+			// Months after this one appear on the site only once published.
+			'require_publish' => 1,
 		);
 	}
 
@@ -66,7 +92,7 @@ class Duty_Sched_Settings {
 		foreach ( $defaults as $key => $default ) {
 			$value = isset( $saved[ $key ] ) ? $saved[ $key ] : '';
 
-			if ( in_array( $key, array( 'enable_group', 'load_css' ), true ) ) {
+			if ( in_array( $key, self::FLAGS, true ) ) {
 				$out[ $key ] = isset( $saved[ $key ] ) ? (int) $saved[ $key ] : (int) $default;
 				continue;
 			}
@@ -75,8 +101,10 @@ class Duty_Sched_Settings {
 			$out[ $key ] = ( '' === $value || null === $value ) ? $default : $value;
 		}
 
-		if ( ! in_array( $out['slot_mode'], array( self::MODE_AM_PM, self::MODE_ALLDAY ), true ) ) {
-			$out['slot_mode'] = self::MODE_AM_PM;
+		foreach ( self::CHOICES as $key => $allowed ) {
+			if ( ! in_array( $out[ $key ], $allowed, true ) ) {
+				$out[ $key ] = $allowed[0];
+			}
 		}
 
 		/**
@@ -111,16 +139,16 @@ class Duty_Sched_Settings {
 		$defaults = self::defaults();
 
 		foreach ( $defaults as $key => $default ) {
-			if ( in_array( $key, array( 'enable_group', 'load_css' ), true ) ) {
+			if ( in_array( $key, self::FLAGS, true ) ) {
 				$clean[ $key ] = empty( $values[ $key ] ) ? 0 : 1;
 				continue;
 			}
 
 			$raw = isset( $values[ $key ] ) ? sanitize_text_field( (string) $values[ $key ] ) : '';
 
-			if ( 'slot_mode' === $key ) {
-				$clean[ $key ] = in_array( $raw, array( self::MODE_AM_PM, self::MODE_ALLDAY ), true ) ? $raw : self::MODE_AM_PM;
-				continue;
+			// An unknown choice means the default.
+			if ( isset( self::CHOICES[ $key ] ) && ! in_array( $raw, self::CHOICES[ $key ], true ) ) {
+				$raw = '';
 			}
 
 			// Store empty when it matches the default, so translations keep working.
@@ -129,6 +157,10 @@ class Duty_Sched_Settings {
 
 		update_option( self::OPTION, $clean );
 		self::$cache = null;
+		// Colours depend on the category switch.
+		if ( class_exists( 'Duty_Sched_Staff' ) ) {
+			Duty_Sched_Staff::flush();
+		}
 	}
 
 	/**
@@ -147,6 +179,15 @@ class Duty_Sched_Settings {
 	 */
 	public static function flush() {
 		self::$cache = null;
+	}
+
+	/**
+	 * Whether months after the current one must be published to be seen.
+	 *
+	 * @return bool
+	 */
+	public static function requires_publish() {
+		return (bool) self::get( 'require_publish' );
 	}
 
 	/**

@@ -1,0 +1,170 @@
+/* Duty Schedule Board — the admin "Print" page: one month on one A4 landscape sheet.
+   Loaded after front.css; the month always keeps its seven columns here,
+   whatever the width of the window. */
+
+@page {
+	size: A4 landscape;
+	margin: 8mm;
+}
+
+html,
+body {
+	margin: 0;
+	padding: 0;
+	color: #1f2328;
+	background: #fff;
+	font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", Meiryo, sans-serif;
+	font-size: 15px;
+	-webkit-print-color-adjust: exact;
+	print-color-adjust: exact;
+}
+
+.dsb-print-page {
+	padding: 12px;
+}
+
+/* The printable area of A4 landscape (minus the page margins), on screen too,
+   so what you see is what prints. The script on the page shrinks the sheet
+   when the month is taller than the page. */
+.dsb-print-sheet {
+	width: 279mm;
+	margin: 0 auto;
+}
+
+.dsb-print-probe {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 1px;
+	height: 192mm; /* 210mm minus the 8mm margins, minus 2mm to spare */
+	visibility: hidden;
+	pointer-events: none;
+}
+
+.dsb-print-toolbar {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	margin: 0 0 12px;
+	padding: 8px 12px;
+	font-size: 13px;
+	color: #50575e;
+	background: #f0f6fc;
+	border: 1px solid #c5d9ed;
+	border-radius: 4px;
+}
+
+.dsb-print-toolbar button {
+	padding: 6px 16px;
+	font: inherit;
+	font-weight: 700;
+	color: #fff;
+	background: #2271b1;
+	border: 0;
+	border-radius: 3px;
+	cursor: pointer;
+}
+
+.dsb-print-title {
+	margin: 0 0 6px;
+	font-size: 22px;
+}
+
+/* Read on paper at arm's length: the small print of the site is a bit bigger here. */
+.dsb-print .dsb-calendar__hours {
+	font-size: .85em;
+}
+
+.dsb-print .dsb-person__hours {
+	font-size: .85em;
+}
+
+.dsb-print .dsb-calendar__note-month,
+.dsb-print .dsb-legend {
+	font-size: .95em;
+}
+
+/* The title above says which month; no navigation on paper. */
+.dsb-print .dsb-calendar__head,
+.dsb-print .dsb-fontsize {
+	display: none;
+}
+
+/* Seven columns, always (the phone list is for screens). */
+.dsb-print .dsb-calendar__table {
+	display: table;
+	width: 100%;
+	table-layout: fixed;
+	font-size: 1em;
+}
+
+.dsb-print .dsb-calendar__table thead {
+	display: table-header-group;
+}
+
+.dsb-print .dsb-calendar__table tbody {
+	display: table-row-group;
+}
+
+.dsb-print .dsb-calendar__table tr {
+	display: table-row;
+}
+
+.dsb-print .dsb-calendar__table th,
+.dsb-print .dsb-calendar__table td {
+	display: table-cell;
+	height: auto;
+	padding: 3px 4px;
+	border: 1px solid #c3c8ce;
+	vertical-align: top;
+	break-inside: avoid;
+}
+
+.dsb-print .dsb-calendar__cell.is-empty-day {
+	display: table-cell;
+}
+
+.dsb-print .dsb-calendar__dow,
+.dsb-print .dsb-calendar__slot-hours {
+	display: none;
+}
+
+.dsb-print .dsb-calendar__slot {
+	display: block;
+	margin: 2px 0 0;
+}
+
+.dsb-print .dsb-calendar__day {
+	font-size: 1.1em;
+}
+
+.dsb-print .dsb-calendar__foot {
+	flex-direction: row;
+}
+
+/* Tighter rows, so most months fit on one sheet at full size. */
+.dsb-print .dsb-calendar__slot + .dsb-calendar__slot {
+	margin-top: .3em;
+}
+
+.dsb-print .dsb-calendar__slot {
+	line-height: 1.25;
+}
+
+.dsb-print .dsb-calendar__day {
+	line-height: 1.2;
+}
+
+@media print {
+	.dsb-print-toolbar {
+		display: none;
+	}
+
+	.dsb-print-page {
+		padding: 0;
+	}
+
+	.dsb-print-sheet {
+		margin: 0 auto;
+	}
+}

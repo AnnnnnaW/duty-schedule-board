@@ -25,21 +25,18 @@ if ( ! defined( 'ABSPATH' ) ) {
 	<dl class="dsb-today__list">
 		<?php foreach ( $args['rows'] as $row ) : ?>
 			<div class="dsb-today__row dsb-today__row--<?php echo esc_attr( $row['period'] ); ?>">
-				<dt class="dsb-today__period"><?php echo esc_html( $row['label'] ); ?></dt>
+				<dt class="dsb-today__period">
+					<?php echo esc_html( $row['label'] ); ?>
+					<?php if ( ! empty( $row['hours'] ) ) : ?>
+						<span class="dsb-today__hours"><?php echo esc_html( $row['hours'] ); ?></span>
+					<?php endif; ?>
+				</dt>
 				<dd class="dsb-today__name <?php echo esc_attr( $row['state'] ); ?>">
-					<?php
-					if ( empty( $row['names'] ) ) {
-						echo esc_html( $row['text'] );
-					} else {
-						$last = count( $row['names'] ) - 1;
-						foreach ( $row['names'] as $i => $name ) {
-							echo '<span class="dsb-today__staff">' . esc_html( $name ) . '</span>';
-							if ( $i < $last ) {
-								echo '<span class="dsb-today__sep">' . esc_html( $args['atts']['separator'] ) . '</span>';
-							}
-						}
-					}
-					?>
+					<?php if ( empty( $row['people'] ) ) : ?>
+						<?php echo esc_html( $row['text'] ); ?>
+					<?php else : ?>
+						<?php echo Duty_Sched_Template::people_html( $row['people'], 'dsb-today__staff', $args['atts']['separator'], 'dsb-today__sep' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped inside. ?>
+					<?php endif; ?>
 					<?php if ( '' !== $row['note'] ) : ?>
 						<span class="dsb-today__note"><?php echo esc_html( $row['note'] ); ?></span>
 					<?php endif; ?>
